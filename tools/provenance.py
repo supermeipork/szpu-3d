@@ -17,7 +17,7 @@ assets = {
     "grass": "leafy_grass",
     "sandstone": "worn_rock_natural_01",
 }
-for image in sorted(Path("public").rglob("*")):
+for image in sorted([*Path("public").rglob("*"), *Path("docs/media").glob("*")]):
     if image.suffix not in (".webp", ".jpg", ".png"):
         continue
     if requested and image.name not in requested:
@@ -31,6 +31,17 @@ for image in sorted(Path("public").rglob("*")):
             + assets[image.stem]
             + ". Local WebP conversion for the campus model."
         )
+    elif group in ("press", "media"):
+        if image.stem in ("willow", "jun", "willow-still", "jun-still") and group=="media":
+            origin=("Original 3D walkthrough in SZPU-east.blend. Excerpts from public/paths composed with "
+                    "tools/readme-reels.sh for the repository. See public/data/sources.txt.")
+        elif image.suffix==".webp":
+            origin=("An original Cycles render of the campus. tools/film_assets.mjs encodes the cover and scene "
+                    "stills from model/trailer.py and model/trace.py for the short. See /data/sources.txt.")
+        else:
+            origin=("Original promotional artwork rendered with tools/press.html and tools/press.py. The base is "
+                    "a Blender Cycles view of SZPU-east.blend. Campus geometry includes OpenStreetMap data, "
+                    "font Ma Shan Zheng under OFL. See public/data/sources.txt.")
     elif group=="gallery":
         slug,kind=image.stem.rsplit("-",1)
         entry=catalog[slug]

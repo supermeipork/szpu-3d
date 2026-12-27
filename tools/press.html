@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>回到西丽湖 · 校园明信片</title>
+<style>
+@font-face{font-family:SZPU;src:url('../model/fonts/MaShanZheng.ttf')}
+:root{
+ --red:#b01d35;
+ --paper:#fffef8;
+ font-family:'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;
+ color:var(--paper);
+ background:#173537;
+ -webkit-print-color-adjust:exact;
+ print-color-adjust:exact;
+}
+body{margin:0;width:100vw;height:100vh;position:relative;overflow:hidden}
+*{box-sizing:border-box}
+p,h1{margin:0}
+.scenery,.shade{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:50% 54%}
+.shade{background:linear-gradient(92deg,rgba(6,28,35,.7) 0%,rgba(6,28,35,.47) 28%,rgba(6,28,35,.24) 52%,rgba(6,28,35,.05) 62%,transparent 72%),linear-gradient(0deg,rgba(6,27,34,.49),transparent 22%)}
+.mast{position:absolute;display:flex;align-items:center;gap:1vw;top:10%;left:5.75%;filter:drop-shadow(0 .19vw .32vw rgba(0,23,31,.27))}
+.mast img{width:4.45vw;height:4.45vw}
+.mast span{font:3.05vw/1.08 SZPU,serif;letter-spacing:.045em;white-space:nowrap}
+.mast small{display:block;text-transform:uppercase;letter-spacing:.145em;font-weight:600;font-size:.93vw;margin:.21vw 0 0 .19vw}
+.type{position:absolute;left:5.85vw;top:34.25%;text-shadow:0 .21vw .74vw rgb(5 23 29 / 32%)}
+h1{display:flex;align-items:center;width:max-content;font:normal 9.46vw/1.15 SZPU,serif;letter-spacing:-.02em;margin-left:-.65vw;transform:rotate(-3.2deg);transform-origin:13% 60%;white-space:nowrap}
+h1 span{display:inline-block}
+h1 span:first-child{transform:rotate(-3.5deg) scale(1.05) translateY(1%)}
+h1 span:nth-child(2){transform:rotate(3.5deg) scale(.84) translateY(3%)}
+h1 span:nth-child(3){transform:rotate(-1deg) translateY(-2%)}
+h1 span:nth-child(4){transform:rotate(-3deg) scale(1.02) translateY(3%)}
+h1 span:nth-child(5){transform:rotate(2deg) translateY(-4%)}
+.seal{font:normal .159em/.99 SZPU,serif;letter-spacing:0;display:inline-block;padding:.275em .28em .22em;background:var(--red);color:#fffefa;box-shadow:inset 0 0 0 .056em #fff9ec;outline:solid .13em var(--red);transform:translate(.42em,.7em) rotate(1deg);border-radius:.065em;text-shadow:none}
+.line{font-size:1.87vw;font-weight:500;line-height:1.6;letter-spacing:.115em;margin-top:1.43vw}
+.action{position:absolute;left:5.96%;bottom:10.7%;display:flex;align-items:center;gap:.95vw;font-size:1.6vw;font-weight:650;letter-spacing:.12em}
+.action svg{width:3.6vw;height:1.7vw}
+.note{position:absolute;bottom:4.35%;right:4.25%;font-size:1.04vw;letter-spacing:.045em;color:#ffffffef;text-shadow:0 .13vw .3vw #00141d}
+.bottom{display:none}
+.share .action{font-size:1.45vw;letter-spacing:.06em}
+.share .action svg{display:none}
+.share .note{font-size:1vw}
+.tablet .line{font-size:1.92vw}
+.portrait .scenery{object-position:64% 50%}
+.portrait .shade{background:linear-gradient(180deg,rgba(6,30,40,.5),rgba(6,30,40,.38) 33%,rgba(6,30,40,.008) 54%,rgba(6,30,40,0) 66%,rgba(7,24,32,.84) 100%)}
+.portrait .mast{top:5.65%;left:6.6%;gap:1.72vw}
+.portrait .mast img{width:7.3vw;height:7.3vw}
+.portrait .mast span{font-size:4.75vw}
+.portrait .mast small{font-size:1.45vw}
+.portrait .type{top:20.8%;left:7.1%}
+.portrait h1{font-size:15.7vw;margin-left:-1vw}
+.portrait .line{font-size:3.37vw;font-weight:550;letter-spacing:.1em;margin-top:2.2vw}
+.portrait .action{display:none}
+.portrait .bottom{position:absolute;bottom:7.55%;left:7.2%;right:7.2%;display:flex;align-items:flex-end;justify-content:space-between;gap:1vw}
+.qr{width:20vw;flex:none;display:block;background:white}
+.bottom strong{font-size:4.2vw;letter-spacing:.055em;display:block}
+.bottom small{display:block;font-size:2.62vw;line-height:1.5;margin-top:.78vw;letter-spacing:.065em;color:var(--paper)}
+.portrait .note{font-size:1.92vw;bottom:3.02%;right:auto;left:7.2%;color:#fafbf9}
+.portrait.path h1{font-size:21.85vw}
+.portrait.path h1 span:nth-child(2){transform:scale(.97) translateY(3%)}
+.portrait.path .type{top:18.8%}
+.portrait.path .scenery{object-position:52% 50%}
+.portrait.jun .scenery{object-position:53.5% 50%}
+.portrait.path .shade{background:linear-gradient(180deg,rgba(5,26,30,.53),rgba(3,23,31,.43) 31%,transparent 52%,transparent 62%,rgba(3,22,29,.87) 100%)}
+.cover .qr,.cover .note{display:none}
+.cover .bottom{bottom:12.5%}
+.cover .bottom strong{font-size:4.55vw;white-space:nowrap}
+.cover .bottom small{font-size:3.15vw}
+.cover .type{top:19%}
+.cover .scenery{object-position:58% 50%}
+.cover .mast{top:10.75%}
+.cover .line{font-size:3.7vw;letter-spacing:.035em}
+.cover .bottom small{letter-spacing:.04em}
+.portrait .line,.portrait .bottom strong{text-shadow:0 .16em .5em rgba(0,10,25,.7)}
+#matrix{display:block}
+a{color:inherit;text-decoration:none}
+body.print #matrix{padding:.3vw;background:#fff}
+body.print .bottom{bottom:8.2%}
+@media print{@page{margin:0}}
+</style>
+<body>
+<img class="scenery" alt="">
+<div class="shade"></div>
+<div class="mast"><img src="../public/mark.svg" alt=""><div><span>深圳职业技术大学</span><small>Shenzhen Polytechnic University</small></div></div>
+<div class="type"><h1></h1><p class="line"></p></div>
+<div class="action"><span>进入 3D 校园</span><svg viewBox="0 0 60 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M0 12H56m-12-10 12 10-12 10"/></svg></div>
+<div class="bottom"><div><strong></strong><small>szpus.zhongmengdong.tech</small></div><a id="matrix" aria-label="打开这处校园漫游"></a></div>
+<p class="note">独立三维复原　·　地图数据 © OpenStreetMap contributors</p>
+<script>
+const $ = (s) => document.querySelector(s)
+async function draw({kind, source, title, line, action, matrix}){
+ document.body.className=kind
+ if(matrix)$('#matrix').href=matrix.url
+ else $('#matrix').removeAttribute('href')
+ $('.scenery').src=source
+ $('h1').replaceChildren(...[...title].map(c=>{
+  const letter=document.createElement('span')
+  letter.textContent=c
+  return letter
+ }))
+ $('h1').insertAdjacentHTML('beforeend','<b class="seal">三维<br>漫游</b>')
+ $('.line').textContent=line
+ $('.bottom strong').textContent=action
+ if(kind.includes('share'))$('.action span').textContent='szpus.zhongmengdong.tech'
+ $('#matrix').innerHTML=matrix.svg||''
+ await Promise.all([...document.images].map(i=>i.decode()))
+ await document.fonts.ready
+ await new Promise(a=>requestAnimationFrame(()=>requestAnimationFrame(a)))
+ if(!document.fonts.check('45px SZPU')) throw Error('Font not loaded')
+}
+</script>
+</body>
+</html>

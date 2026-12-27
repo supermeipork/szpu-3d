@@ -1,0 +1,22 @@
+name: 反馈网页问题
+description: 记录加载、旋转、声音、视频或操作问题
+title: "[网页] "
+body:
+  - type: input
+    id: device
+    attributes:
+      label: 设备与浏览器
+      placeholder: 例如安卓手机，微信内置浏览器，竖屏
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 做了什么操作，画面出现了什么问题？
+      description: 可以附上校园中的视角链接。请移除任何隐私、令牌、账号、设备标识和本地路径。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你希望看到什么？

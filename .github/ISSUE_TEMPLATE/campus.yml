@@ -1,0 +1,28 @@
+name: 校园细节更正
+description: 补充一个地标、一段坡道或一栋楼的外观
+title: "[校园] "
+body:
+  - type: markdown
+    attributes:
+      value: "这里是公开讨论。请勿提交学号、门禁信息、人员行踪、车牌、人脸或宿舍内部照片。无需提供身份。"
+  - type: input
+    id: place
+    attributes:
+      label: 你在看哪里？
+      description: 请填公共地标或从网页分享按钮复制的虚拟视角链接。
+      placeholder: 例如从正行路走向均园，面向宿舍
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 画面里有什么地方需要调整？
+      description: 一处差异就够了。请说明你面对的方向，方便辨认左右。
+      placeholder: 例如往坡上走时，左侧树荫比图里更茂密。
+    validations:
+      required: true
+  - type: input
+    id: period
+    attributes:
+      label: 印象中的大致年份（选填）
+      description: 有助于区分园区调整前后的样子。
