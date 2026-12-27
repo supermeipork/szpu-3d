@@ -1,0 +1,4 @@
+{
+  "prompt": "Source: Blender Cycles equirectangular exterior render from SZPU-east.blend. Camera willow0 in src/angles.json, rendered from the same camera centre as the walk. Tools: model/regions.py, tools/regions.mjs, tools/panoramas.mjs. See /data/sources.txt.\n",
+  "createdAt": "2026-12-27T01:52:21.462Z"
+}

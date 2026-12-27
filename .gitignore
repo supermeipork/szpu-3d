@@ -1,0 +1,26 @@
+node_modules/
+.venv/
+.bdeps/
+.wrangler/
+.env*
+.dev.vars*
+build/
+dist/
+**/__pycache__/
+*.blend1
+references/
+qa/
+delivery/
+.ruff_cache/
+.impeccable/review/
+
+# Local previews, editing workspaces and heavyweight native releases
+test-dist/
+.vision/
+model/*.blend
+model/*.blend[0-9]*
+*.blend@
+*.log
+*.pem
+*.key
+.DS_Store

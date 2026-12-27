@@ -1,0 +1,678 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-27T11:40:41Z",
+  "title": "Design System: 深圳职业技术大学三维校园漫游",
+  "extensions": {
+    "colorMeta": {
+      "tour": {
+        "role": "primary",
+        "displayName": "漫游红",
+        "canonical": "#bd233b",
+        "tonalRamp": [
+          "oklch(15% 0.0412 19.2)",
+          "oklch(26% 0.0880 19.2)",
+          "oklch(38% 0.1461 19.2)",
+          "oklch(49% 0.1873 19.2)",
+          "oklch(61% 0.1686 19.2)",
+          "oklch(72% 0.1161 19.2)",
+          "oklch(84% 0.0656 19.2)",
+          "oklch(95% 0.0225 19.2)"
+        ]
+      },
+      "gate": {
+        "role": "primary",
+        "displayName": "校门红",
+        "canonical": "#aa182c",
+        "tonalRamp": [
+          "oklch(15% 0.0391 21.4)",
+          "oklch(26% 0.0835 21.4)",
+          "oklch(38% 0.1386 21.4)",
+          "oklch(49% 0.1777 21.4)",
+          "oklch(61% 0.1599 21.4)",
+          "oklch(72% 0.1102 21.4)",
+          "oklch(84% 0.0622 21.4)",
+          "oklch(95% 0.0213 21.4)"
+        ]
+      },
+      "campus-current": {
+        "role": "primary",
+        "displayName": "园区选中红",
+        "canonical": "#aa1830",
+        "tonalRamp": [
+          "oklch(15% 0.0390 19.9)",
+          "oklch(26% 0.0834 19.9)",
+          "oklch(38% 0.1384 19.9)",
+          "oklch(49% 0.1775 19.9)",
+          "oklch(61% 0.1597 19.9)",
+          "oklch(72% 0.1100 19.9)",
+          "oklch(84% 0.0621 19.9)",
+          "oklch(95% 0.0213 19.9)"
+        ]
+      },
+      "landmark-focus": {
+        "role": "primary",
+        "displayName": "地标聚焦红",
+        "canonical": "#b02038",
+        "tonalRamp": [
+          "oklch(15% 0.0390 18.5)",
+          "oklch(26% 0.0834 18.5)",
+          "oklch(38% 0.1384 18.5)",
+          "oklch(49% 0.1775 18.5)",
+          "oklch(61% 0.1597 18.5)",
+          "oklch(72% 0.1100 18.5)",
+          "oklch(84% 0.0621 18.5)",
+          "oklch(95% 0.0213 18.5)"
+        ]
+      },
+      "map-current": {
+        "role": "primary",
+        "displayName": "地图选中红",
+        "canonical": "#ac1c34",
+        "tonalRamp": [
+          "oklch(15% 0.0389 19.1)",
+          "oklch(26% 0.0830 19.1)",
+          "oklch(38% 0.1378 19.1)",
+          "oklch(49% 0.1767 19.1)",
+          "oklch(61% 0.1590 19.1)",
+          "oklch(72% 0.1095 19.1)",
+          "oklch(84% 0.0618 19.1)",
+          "oklch(95% 0.0212 19.1)"
+        ]
+      },
+      "overlay": {
+        "role": "neutral",
+        "displayName": "工具底色",
+        "canonical": "rgb(13 29 36 / 0.76)",
+        "tonalRamp": [
+          "oklch(15% 0.0056 228.0)",
+          "oklch(26% 0.0120 228.0)",
+          "oklch(38% 0.0200 228.0)",
+          "oklch(49% 0.0256 228.0)",
+          "oklch(61% 0.0231 228.0)",
+          "oklch(72% 0.0159 228.0)",
+          "oklch(84% 0.0090 228.0)",
+          "oklch(95% 0.0031 228.0)"
+        ]
+      },
+      "landmark": {
+        "role": "neutral",
+        "displayName": "地标底色",
+        "canonical": "rgba(12, 28, 35, 0.85)",
+        "tonalRamp": [
+          "oklch(15% 0.0056 228.1)",
+          "oklch(26% 0.0121 228.1)",
+          "oklch(38% 0.0200 228.1)",
+          "oklch(49% 0.0257 228.1)",
+          "oklch(61% 0.0231 228.1)",
+          "oklch(72% 0.0159 228.1)",
+          "oklch(84% 0.0090 228.1)",
+          "oklch(95% 0.0031 228.1)"
+        ]
+      },
+      "map": {
+        "role": "neutral",
+        "displayName": "地图底色",
+        "canonical": "rgb(12 30 37 / 0.93)",
+        "tonalRamp": [
+          "oklch(15% 0.0060 225.4)",
+          "oklch(26% 0.0129 225.4)",
+          "oklch(38% 0.0214 225.4)",
+          "oklch(49% 0.0274 225.4)",
+          "oklch(61% 0.0247 225.4)",
+          "oklch(72% 0.0170 225.4)",
+          "oklch(84% 0.0096 225.4)",
+          "oklch(95% 0.0033 225.4)"
+        ]
+      },
+      "caption": {
+        "role": "neutral",
+        "displayName": "简介底色",
+        "canonical": "#10212bee",
+        "tonalRamp": [
+          "oklch(15% 0.0066 235.7)",
+          "oklch(26% 0.0140 235.7)",
+          "oklch(38% 0.0233 235.7)",
+          "oklch(49% 0.0298 235.7)",
+          "oklch(61% 0.0268 235.7)",
+          "oklch(72% 0.0185 235.7)",
+          "oklch(84% 0.0104 235.7)",
+          "oklch(95% 0.0036 235.7)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "分隔线",
+        "canonical": "rgb(255 255 255 / 0.19)",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "纸白",
+        "canonical": "#fafbf9",
+        "tonalRamp": [
+          "oklch(15% 0.0006 128.5)",
+          "oklch(26% 0.0013 128.5)",
+          "oklch(38% 0.0022 128.5)",
+          "oklch(49% 0.0028 128.5)",
+          "oklch(61% 0.0025 128.5)",
+          "oklch(72% 0.0018 128.5)",
+          "oklch(84% 0.0010 128.5)",
+          "oklch(95% 0.0003 128.5)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "纯白",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "说明正文",
+        "canonical": "#17302f",
+        "tonalRamp": [
+          "oklch(15% 0.0069 192.2)",
+          "oklch(26% 0.0146 192.2)",
+          "oklch(38% 0.0243 192.2)",
+          "oklch(49% 0.0312 192.2)",
+          "oklch(61% 0.0281 192.2)",
+          "oklch(72% 0.0193 192.2)",
+          "oklch(84% 0.0109 192.2)",
+          "oklch(95% 0.0037 192.2)"
+        ]
+      },
+      "menu-ink": {
+        "role": "neutral",
+        "displayName": "菜单正文",
+        "canonical": "#17322f",
+        "tonalRamp": [
+          "oklch(15% 0.0074 186.2)",
+          "oklch(26% 0.0158 186.2)",
+          "oklch(38% 0.0262 186.2)",
+          "oklch(49% 0.0336 186.2)",
+          "oklch(61% 0.0303 186.2)",
+          "oklch(72% 0.0209 186.2)",
+          "oklch(84% 0.0118 186.2)",
+          "oklch(95% 0.0040 186.2)"
+        ]
+      },
+      "tool-ink": {
+        "role": "neutral",
+        "displayName": "选中工具文字",
+        "canonical": "#163035",
+        "tonalRamp": [
+          "oklch(15% 0.0073 211.5)",
+          "oklch(26% 0.0156 211.5)",
+          "oklch(38% 0.0259 211.5)",
+          "oklch(49% 0.0332 211.5)",
+          "oklch(61% 0.0298 211.5)",
+          "oklch(72% 0.0206 211.5)",
+          "oklch(84% 0.0116 211.5)",
+          "oklch(95% 0.0040 211.5)"
+        ]
+      },
+      "tool-hover": {
+        "role": "neutral",
+        "displayName": "工具悬停底色",
+        "canonical": "#152933",
+        "tonalRamp": [
+          "oklch(15% 0.0070 231.4)",
+          "oklch(26% 0.0150 231.4)",
+          "oklch(38% 0.0249 231.4)",
+          "oklch(49% 0.0319 231.4)",
+          "oklch(61% 0.0287 231.4)",
+          "oklch(72% 0.0198 231.4)",
+          "oklch(84% 0.0112 231.4)",
+          "oklch(95% 0.0038 231.4)"
+        ]
+      },
+      "pause": {
+        "role": "neutral",
+        "displayName": "暂停底色",
+        "canonical": "#f9fbfc",
+        "tonalRamp": [
+          "oklch(15% 0.0006 228.8)",
+          "oklch(26% 0.0012 228.8)",
+          "oklch(38% 0.0020 228.8)",
+          "oklch(49% 0.0025 228.8)",
+          "oklch(61% 0.0023 228.8)",
+          "oklch(72% 0.0016 228.8)",
+          "oklch(84% 0.0009 228.8)",
+          "oklch(95% 0.0003 228.8)"
+        ]
+      },
+      "pause-ink": {
+        "role": "neutral",
+        "displayName": "暂停文字",
+        "canonical": "#142b34",
+        "tonalRamp": [
+          "oklch(15% 0.0073 225.5)",
+          "oklch(26% 0.0157 225.5)",
+          "oklch(38% 0.0260 225.5)",
+          "oklch(49% 0.0334 225.5)",
+          "oklch(61% 0.0301 225.5)",
+          "oklch(72% 0.0207 225.5)",
+          "oklch(84% 0.0117 225.5)",
+          "oklch(95% 0.0040 225.5)"
+        ]
+      },
+      "thumbnail": {
+        "role": "neutral",
+        "displayName": "缩略图底色",
+        "canonical": "#234242",
+        "tonalRamp": [
+          "oklch(15% 0.0081 195.6)",
+          "oklch(26% 0.0173 195.6)",
+          "oklch(38% 0.0288 195.6)",
+          "oklch(49% 0.0369 195.6)",
+          "oklch(61% 0.0332 195.6)",
+          "oklch(72% 0.0229 195.6)",
+          "oklch(84% 0.0129 195.6)",
+          "oklch(95% 0.0044 195.6)"
+        ]
+      },
+      "map-label": {
+        "role": "neutral",
+        "displayName": "地图标签底色",
+        "canonical": "#112c35de",
+        "tonalRamp": [
+          "oklch(15% 0.0081 222.4)",
+          "oklch(26% 0.0172 222.4)",
+          "oklch(38% 0.0286 222.4)",
+          "oklch(49% 0.0367 222.4)",
+          "oklch(61% 0.0330 222.4)",
+          "oklch(72% 0.0227 222.4)",
+          "oklch(84% 0.0128 222.4)",
+          "oklch(95% 0.0044 222.4)"
+        ]
+      },
+      "source": {
+        "role": "secondary",
+        "displayName": "简介链接",
+        "canonical": "#b7e5ea",
+        "tonalRamp": [
+          "oklch(15% 0.0105 204.5)",
+          "oklch(26% 0.0225 204.5)",
+          "oklch(38% 0.0374 204.5)",
+          "oklch(49% 0.0479 204.5)",
+          "oklch(61% 0.0432 204.5)",
+          "oklch(72% 0.0297 204.5)",
+          "oklch(84% 0.0168 204.5)",
+          "oklch(95% 0.0058 204.5)"
+        ]
+      },
+      "guide-link": {
+        "role": "secondary",
+        "displayName": "说明链接",
+        "canonical": "#12625b",
+        "tonalRamp": [
+          "oklch(15% 0.0161 185.9)",
+          "oklch(26% 0.0344 185.9)",
+          "oklch(38% 0.0571 185.9)",
+          "oklch(49% 0.0732 185.9)",
+          "oklch(61% 0.0659 185.9)",
+          "oklch(72% 0.0454 185.9)",
+          "oklch(84% 0.0256 185.9)",
+          "oklch(95% 0.0088 185.9)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "identity": {
+        "displayName": "校名",
+        "purpose": "左上角的中文校名。"
+      },
+      "place": {
+        "displayName": "地名",
+        "purpose": "桌面航拍与步行视角的完整地点名称。"
+      },
+      "place-mobile": {
+        "displayName": "手机地名",
+        "purpose": "宽度不超过 760px 的当前地点。"
+      },
+      "tour": {
+        "displayName": "自动漫游",
+        "purpose": "开始或暂停自动漫游。"
+      },
+      "landmark": {
+        "displayName": "航拍地标",
+        "purpose": "与场景坐标关联的短名称。"
+      },
+      "thumbnail": {
+        "displayName": "视角缩略图",
+        "purpose": "缩略图下沿的地点简称。"
+      },
+      "caption": {
+        "displayName": "地标简介",
+        "purpose": "当前地点的详细介绍。"
+      },
+      "guide": {
+        "displayName": "操作指南",
+        "purpose": "使用方法、模型范围和来源。"
+      },
+      "credits": {
+        "displayName": "底部署名",
+        "purpose": "署名中的拉丁字母使用 Noto Sans，中文回退到 Noto Sans CJK SC。"
+      }
+    },
+    "shadows": [
+      {
+        "name": "shadow",
+        "value": "0 2px 8px rgb(4 19 27 / 0.44)",
+        "purpose": "校名、地名、署名与园区菜单。"
+      },
+      {
+        "name": "pin",
+        "value": "0 3px 9px #05151c3d",
+        "purpose": "地标标签。"
+      },
+      {
+        "name": "view",
+        "value": "0 3px 6px #0e202733",
+        "purpose": "地标缩略图。"
+      },
+      {
+        "name": "current-view",
+        "value": "inset 0 0 0 2.5px white",
+        "purpose": "当前视角的内描边。"
+      },
+      {
+        "name": "map",
+        "value": "0 7px 28px rgb(5 14 19 / 0.26)",
+        "purpose": "正投影地图。"
+      },
+      {
+        "name": "map-label",
+        "value": "0 1px 4px #07192148",
+        "purpose": "地图上的地点短名称。"
+      }
+    ],
+    "motion": [
+      {
+        "name": "control",
+        "value": "0.18s",
+        "purpose": "按钮背景、文字、不透明度和缩放。"
+      },
+      {
+        "name": "pin",
+        "value": "0.16s",
+        "purpose": "地标背景与不透明度。"
+      },
+      {
+        "name": "campus",
+        "value": "0.24s",
+        "purpose": "园区列表展开时的箭头转动。"
+      },
+      {
+        "name": "thumbnail",
+        "value": "0.38s",
+        "purpose": "缩略图内的图像放大到 1.12 倍。"
+      },
+      {
+        "name": "poster",
+        "value": "0.46s",
+        "purpose": "场景准备好后淡出静态图像。"
+      },
+      {
+        "name": "zoom",
+        "value": "350ms",
+        "purpose": "加减按钮改变镜头距离。"
+      },
+      {
+        "name": "recenter",
+        "value": "700ms",
+        "purpose": "双击地面靠近目标。"
+      },
+      {
+        "name": "manual",
+        "value": "1570ms",
+        "purpose": "手动选择地标的弧线飞行。"
+      },
+      {
+        "name": "tour",
+        "value": "2460ms",
+        "purpose": "自动漫游的单次飞行。"
+      },
+      {
+        "name": "interval",
+        "value": "6800ms",
+        "purpose": "自动漫游的常规切换间隔。"
+      },
+      {
+        "name": "reduced-interval",
+        "value": "4200ms",
+        "purpose": "减少动态效果或使用模型图集时的切换间隔。"
+      },
+      {
+        "name": "status",
+        "value": "2600ms",
+        "purpose": "操作提示显示时长。"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "pin-limit-width",
+        "value": "1080px"
+      },
+      {
+        "name": "max-width-tablet",
+        "value": "1000px"
+      },
+      {
+        "name": "max-width-mobile",
+        "value": "760px"
+      },
+      {
+        "name": "max-width-short-header",
+        "value": "577px"
+      },
+      {
+        "name": "max-width-compact",
+        "value": "385px"
+      },
+      {
+        "name": "max-width-smallest",
+        "value": "350px"
+      },
+      {
+        "name": "max-height-mobile-map",
+        "value": "755px"
+      },
+      {
+        "name": "max-height-desktop-map",
+        "value": "754px"
+      },
+      {
+        "name": "max-height-compact-rail",
+        "value": "670px"
+      },
+      {
+        "name": "max-height-compact",
+        "value": "630px"
+      },
+      {
+        "name": "max-height-hidden-zoom",
+        "value": "565px"
+      },
+      {
+        "name": "max-height-short-map",
+        "value": "540px"
+      },
+      {
+        "name": "min-height-compact-rail",
+        "value": "481px"
+      },
+      {
+        "name": "max-height-landscape",
+        "value": "480px"
+      }
+    ],
+    "backdropFilters": [
+      {
+        "name": "overlay",
+        "value": "blur(12px)",
+        "purpose": "工具条、独立工具、指南针和地图。"
+      },
+      {
+        "name": "dialog",
+        "value": "blur(5px)",
+        "purpose": "说明对话框背后的场景。"
+      }
+    ],
+    "focusRings": [
+      {
+        "name": "control",
+        "value": "3px solid white",
+        "purpose": "按钮和链接向外偏移 4px，缩略图偏移为 0。"
+      },
+      {
+        "name": "scene",
+        "value": "3px solid white",
+        "purpose": "三维画布向内偏移 4px。"
+      },
+      {
+        "name": "guide",
+        "value": "2px solid #9b2033",
+        "purpose": "操作指南中的控件与链接。"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "自动漫游",
+      "kind": "button",
+      "refersTo": "tour",
+      "description": "从当前视角前往下一处地标。",
+      "html": "<button type=\"button\" class=\"ds-button ds-tour\" aria-pressed=\"false\"><svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 4.5a1 1 0 0 1 1.53-.85l11.17 7.5a1 1 0 0 1 0 1.7L8.53 20.35A1 1 0 0 1 7 19.5Z\"/></svg>自动漫游</button>",
+      "css": ".ds-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;touch-action:manipulation;color:var(--paper,#fafbf9);border:0;background:none;padding:0;font:500 14px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;transition:background-color .18s,color .18s,opacity .18s,transform .18s}.ds-button svg{display:block;flex:none}.ds-button:hover{background-color:rgb(255 255 255 / .16)}.ds-button:focus-visible{outline:3px solid white;outline-offset:4px}.ds-button:active{transform:scale(.95)}.ds-button:disabled{opacity:.48;cursor:default}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button .ds-scene{transition:none!important}}.ds-tour{gap:10px;border-radius:36px;padding:0 22px 0 17px;height:52px;background:#bd233b;color:white;font-weight:650;letter-spacing:.04em;font-size:15px}.ds-tour:hover{background-color:#152933}.ds-tour[aria-pressed=\"true\"]{background:#f9fbfc;color:#142b34}"
+    },
+    {
+      "name": "暂停漫游",
+      "kind": "button",
+      "refersTo": "tour-pause",
+      "description": "停止自动飞行，保留当前镜头。",
+      "html": "<button type=\"button\" class=\"ds-button ds-tour\" aria-pressed=\"true\"><svg aria-hidden=\"true\" width=\"21\" height=\"21\" viewBox=\"0 0 24 24\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 4h4v16H6ZM14 4h4v16h-4Z\"/></svg>暂停漫游</button>",
+      "css": ".ds-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;touch-action:manipulation;color:var(--paper,#fafbf9);border:0;background:none;padding:0;font:500 14px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;transition:background-color .18s,color .18s,opacity .18s,transform .18s}.ds-button svg{display:block;flex:none}.ds-button:hover{background-color:rgb(255 255 255 / .16)}.ds-button:focus-visible{outline:3px solid white;outline-offset:4px}.ds-button:active{transform:scale(.95)}.ds-button:disabled{opacity:.48;cursor:default}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button .ds-scene{transition:none!important}}.ds-tour{gap:10px;border-radius:36px;padding:0 22px 0 17px;height:52px;background:#bd233b;color:white;font-weight:650;letter-spacing:.04em;font-size:15px}.ds-tour:hover{background-color:#152933}.ds-tour[aria-pressed=\"true\"]{background:#f9fbfc;color:#142b34}"
+    },
+    {
+      "name": "分享视角",
+      "kind": "button",
+      "refersTo": "tool",
+      "description": "复制航拍或步行位置链接。",
+      "html": "<button type=\"button\" aria-label=\"复制当前视角链接\" class=\"ds-button ds-tool\"><svg aria-hidden=\"true\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 11l6-4m-6 6 6 4M9 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM21 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM21 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z\"/></svg></button>",
+      "css": ".ds-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;touch-action:manipulation;color:var(--paper,#fafbf9);border:0;background:none;padding:0;font:500 14px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;transition:background-color .18s,color .18s,opacity .18s,transform .18s}.ds-button svg{display:block;flex:none}.ds-button:hover{background-color:rgb(255 255 255 / .16)}.ds-button:focus-visible{outline:3px solid white;outline-offset:4px}.ds-button:active{transform:scale(.95)}.ds-button:disabled{opacity:.48;cursor:default}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button .ds-scene{transition:none!important}}.ds-tool{background:var(--overlay,rgb(13 29 36 / .76));backdrop-filter:blur(12px);width:var(--side,46px);height:var(--side,46px);border-radius:50%}.ds-tool:hover{background-color:#152933}"
+    },
+    {
+      "name": "光照时段",
+      "kind": "custom",
+      "refersTo": "light-bar",
+      "description": "显示当前时段，在白天、黄昏与夜晚间切换。",
+      "html": "<div class=\"ds-lights\" role=\"group\" aria-label=\"光照时段\"><button type=\"button\" class=\"ds-button\" aria-label=\"白天\" aria-pressed=\"true\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0ZM12 1.4v2.25M12 20.35v2.25M1.4 12h2.25M20.35 12h2.25M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6\"/></svg><span>白天</span></button><button type=\"button\" class=\"ds-button\" aria-label=\"黄昏\" aria-pressed=\"false\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 16a6 6 0 0 1 12 0M2 16h20M5 20h14M12 2v4m-8 1 2 2m14-2-2 2M2 12l1 .3M22 12l-1 .3\"/></svg><span>黄昏</span></button><button type=\"button\" class=\"ds-button\" aria-label=\"夜晚\" aria-pressed=\"false\"><svg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M20.9 14.5A9.4 9.4 0 0 1 9.5 3.1 9.4 9.4 0 1 0 20.9 14.5Z\"/></svg><span>夜晚</span></button></div>",
+      "css": ".ds-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;touch-action:manipulation;color:var(--paper,#fafbf9);border:0;background:none;padding:0;font:500 14px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;transition:background-color .18s,color .18s,opacity .18s,transform .18s}.ds-button svg{display:block;flex:none}.ds-button:hover{background-color:rgb(255 255 255 / .16)}.ds-button:focus-visible{outline:3px solid white;outline-offset:4px}.ds-button:active{transform:scale(.95)}.ds-button:disabled{opacity:.48;cursor:default}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button .ds-scene{transition:none!important}}.ds-lights{background:var(--overlay,rgb(13 29 36 / .76));backdrop-filter:blur(12px);display:inline-flex;align-items:center;gap:1px;padding:4px;border-radius:25px}.ds-lights .ds-button{min-width:39px;height:38px;border-radius:22px;gap:7px}.ds-lights [aria-pressed=\"true\"]{background:white;color:#163035;padding:0 13px;font-weight:600}.ds-lights [aria-pressed=\"false\"] span{display:none}"
+    },
+    {
+      "name": "园区菜单",
+      "kind": "nav",
+      "refersTo": "campus-menu",
+      "description": "列出三个园区，用勾号和红字标明当前位置。",
+      "html": "<nav class=\"ds-campus\" aria-label=\"切换园区\"><button type=\"button\" class=\"ds-button\" aria-current=\"true\">西丽湖园区<svg aria-hidden=\"true\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4.5 12.5l5 5L20 6.7\"/></svg></button><button type=\"button\" class=\"ds-button\" aria-current=\"false\">留仙洞园区</button><button type=\"button\" class=\"ds-button\" aria-current=\"false\">官龙山园区</button></nav>",
+      "css": ".ds-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;touch-action:manipulation;color:var(--paper,#fafbf9);border:0;background:none;padding:0;font:500 14px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;transition:background-color .18s,color .18s,opacity .18s,transform .18s}.ds-button svg{display:block;flex:none}.ds-button:hover{background-color:rgb(255 255 255 / .16)}.ds-button:focus-visible{outline:3px solid white;outline-offset:4px}.ds-button:active{transform:scale(.95)}.ds-button:disabled{opacity:.48;cursor:default}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button .ds-scene{transition:none!important}}.ds-campus{box-sizing:border-box;width:189px;background:var(--paper,#fafbf9);border-radius:15px;padding:6px;box-shadow:var(--shadow,0 2px 8px rgb(4 19 27 / .44))}.ds-campus .ds-button{min-height:46px;color:#17322f;width:100%;justify-content:space-between;padding:0 15px;border-radius:10px}.ds-campus .ds-button:is(:hover,:focus-visible){background-color:#e3ece6}.ds-campus .ds-button[aria-current=\"true\"]{color:#aa1830;font-weight:700}"
+    },
+    {
+      "name": "地标",
+      "kind": "chip",
+      "refersTo": "pin",
+      "description": "定位并前往东湖。",
+      "html": "<button type=\"button\" class=\"ds-button ds-pin\" title=\"前往东湖\">东湖</button>",
+      "css": ".ds-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;touch-action:manipulation;color:var(--paper,#fafbf9);border:0;background:none;padding:0;font:500 14px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;transition:background-color .18s,color .18s,opacity .18s,transform .18s}.ds-button svg{display:block;flex:none}.ds-button:hover{background-color:rgb(255 255 255 / .16)}.ds-button:focus-visible{outline:3px solid white;outline-offset:4px}.ds-button:active{transform:scale(.95)}.ds-button:disabled{opacity:.48;cursor:default}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button .ds-scene{transition:none!important}}.ds-pin{position:relative;margin-bottom:24px;border-radius:8px;background:rgba(12,28,35,.85);text-shadow:0 1px 2px #1117;box-shadow:0 3px 9px #05151c3d;min-height:32px;padding:4px 12px;font-size:13px;font-weight:550;letter-spacing:.04em;white-space:nowrap;transition:background-color .16s,opacity .16s}.ds-pin:before,.ds-pin:after{content:\"\";position:absolute;left:50%;pointer-events:none}.ds-pin:before{height:18px;width:1px;top:100%;background:#fffd}.ds-pin:after{width:7px;height:7px;top:calc(100% + 16px);border-radius:50%;background:white;box-shadow:0 0 0 4px #ffffff42,0 2px 4px #0f292e9c;transform:translateX(-50%)}.ds-pin:is(:hover,:focus-visible){background:#b02038}"
+    },
+    {
+      "name": "全景缩略图",
+      "kind": "card",
+      "refersTo": "view",
+      "description": "以模型渲染图显示当前地标。",
+      "html": "<button type=\"button\" class=\"ds-button ds-view\" aria-label=\"园区全景\" aria-current=\"true\"><span class=\"ds-scene\" aria-hidden=\"true\"></span><span class=\"ds-label\">全景</span></button>",
+      "css": ".ds-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;touch-action:manipulation;color:var(--paper,#fafbf9);border:0;background:none;padding:0;font:500 14px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;transition:background-color .18s,color .18s,opacity .18s,transform .18s}.ds-button svg{display:block;flex:none}.ds-button:hover{background-color:rgb(255 255 255 / .16)}.ds-button:focus-visible{outline:3px solid white;outline-offset:4px}.ds-button:active{transform:scale(.95)}.ds-button:disabled{opacity:.48;cursor:default}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button .ds-scene{transition:none!important}}.ds-view{position:relative;width:var(--card,clamp(104px,8.3vw,152px));height:calc(var(--card,clamp(104px,8.3vw,152px)) * .64);border-radius:11px;background:#234242;overflow:hidden;isolation:isolate;align-items:flex-end;white-space:nowrap;box-shadow:0 3px 6px #0e202733}.ds-scene,.ds-view:after{position:absolute;inset:0;z-index:-2}.ds-scene{transition:transform .38s;background:center/cover url(\"data:image/webp;base64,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\")}.ds-view:after{content:\"\";background:linear-gradient(transparent 10%,#0c1a2344 40%,#04111edb);z-index:-1;border-radius:inherit}.ds-view[aria-current=\"true\"]:after{box-shadow:inset 0 0 0 2.5px white}.ds-view:is(:hover,:focus-visible) .ds-scene{transform:scale(1.12)}.ds-view:focus-visible{outline-offset:0}.ds-label{font-weight:600;font-size:13px;margin-bottom:9px;letter-spacing:.025em;text-shadow:0 1px 2px #102428}"
+    },
+    {
+      "name": "地图地名",
+      "kind": "button",
+      "refersTo": "map-label",
+      "description": "正投影地图中标明当前航拍地点。",
+      "html": "<button type=\"button\" class=\"ds-button ds-map\" aria-current=\"true\">厚德楼</button>",
+      "css": ".ds-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;touch-action:manipulation;color:var(--paper,#fafbf9);border:0;background:none;padding:0;font:500 14px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;transition:background-color .18s,color .18s,opacity .18s,transform .18s}.ds-button svg{display:block;flex:none}.ds-button:hover{background-color:rgb(255 255 255 / .16)}.ds-button:focus-visible{outline:3px solid white;outline-offset:4px}.ds-button:active{transform:scale(.95)}.ds-button:disabled{opacity:.48;cursor:default}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button .ds-scene{transition:none!important}}.ds-map{min-height:24px;white-space:nowrap;padding:1px 7px;font-size:12px;font-weight:600;background:#112c35de;border-radius:6px;box-shadow:0 1px 4px #07192148}.ds-map[aria-current=\"true\"],.ds-map:hover{background:#ac1c34;color:white}"
+    },
+    {
+      "name": "地标简介",
+      "kind": "card",
+      "refersTo": "description",
+      "description": "说明当前地点，并链接到校方资料。",
+      "html": "<div class=\"ds-description\">从正门沿正德路望向厚德楼，向北依次是东湖、柳园和田径场。<br><a href=\"https://www.szpu.edu.cn/info/1010/20913.htm\" target=\"_blank\" rel=\"noopener\">查看校方实景相册<svg aria-hidden=\"true\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M10 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-5M14 3h7v7M21 3 10 14\"/></svg></a></div>",
+      "css": ".ds-description{box-sizing:border-box;width:320px;max-width:70vw;padding:15px 18px;background:#10212bee;border-radius:13px;color:var(--paper,#fafbf9);font:14px/1.8 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;text-shadow:var(--shadow,0 2px 8px rgb(4 19 27 / .44))}.ds-description a{display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:13px;font-weight:600;text-decoration:none;text-underline-offset:3px;color:#b7e5ea}.ds-description a:hover{ text-decoration:underline}.ds-description a:focus-visible{outline:3px solid white;outline-offset:4px}.ds-description a:active{color:#b7e5ea}"
+    },
+    {
+      "name": "模型图集",
+      "kind": "custom",
+      "refersTo": "status",
+      "description": "三维场景不可用时保留图集和重试入口。",
+      "html": "<div class=\"ds-status\">模型图集 <button type=\"button\" class=\"ds-button\">重试三维模式</button></div>",
+      "css": ".ds-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;touch-action:manipulation;color:var(--paper,#fafbf9);border:0;background:none;padding:0;font:500 14px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;transition:background-color .18s,color .18s,opacity .18s,transform .18s}.ds-button svg{display:block;flex:none}.ds-button:hover{background-color:rgb(255 255 255 / .16)}.ds-button:focus-visible{outline:3px solid white;outline-offset:4px}.ds-button:active{transform:scale(.95)}.ds-button:disabled{opacity:.48;cursor:default}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button .ds-scene{transition:none!important}}.ds-status{box-sizing:border-box;display:inline-block;border-radius:22px;color:var(--paper,#fafbf9);background:var(--overlay,rgb(13 29 36 / .76));padding:9px 16px;font:13px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;text-align:center}.ds-status .ds-button{font-size:13px;margin-left:8px;text-decoration:underline;text-underline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "沿熟悉的路认校园",
+    "overview": "打开首页时默认进入西丽湖园区的三维全景。加载期间显示同一模型的俯瞰图。需要参考校方照片时，访客可以主动切换到实景视角。选择「柳园上坡」或「均园上坡」，可以从坡脚沿成排的自行车走到保安亭和宿舍楼前。\n\n画面中央留给场景。顶部依次放置「三维漫游」和「实景视角」，右侧只显示当前可用的工具。底部缩略图随模式切换，进度条标出在坡道上已走的距离。拖动对照线可查看照片和模型之间的差异。",
+    "keyCharacteristics": [
+      "校门拱形标记与毛笔校名位于主画面左上角。",
+      "宋体地名与缩略图中的短名称指向同一地点。来源和估算说明跟随当前视角。",
+      "航拍标签用细线和白点标出地标。沿路环顾和机位对照隐藏主工具栏。",
+      "横屏与竖屏独立取景，为路线进度、手势、步行摇杆和返回操作留出空间。"
+    ],
+    "rules": [
+      {
+        "name": "The Selection Rule.",
+        "body": "缩略图用白色内描边标出当前视角，地图用红底标出当前航拍地标，园区菜单用红字和勾号标出当前园区。",
+        "section": "colors"
+      },
+      {
+        "name": "The Place Name Rule.",
+        "body": "左下角写完整地名，航拍标签和缩略图写短名称，例如“园区正门”和“正门”。",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do 使用当前模式对应画面制作缩略图和载入画面，选中项保留白色内描边。",
+      "Do 区分学校照片、实景投影、校方全景和三维渲染，保留摄影与地图署名。",
+      "Do 在手机实测地标、摇杆、指南针和地图的位置，给画面中央留出拖动空间。"
+    ],
+    "donts": [
+      "Don't 给当前航拍地标重复叠加悬浮标签，当前名称由左下角标题和缩略图标明。",
+      "Don't 在模型图集中显示需要三维场景才能操作的光照、步行和镜头工具。",
+      "Don't 把正投影地图上的可落脚区域当作实际通行依据。",
+      "Don't 将手工推定的坡度、车辆数量、保安亭外形或位置称作现场测量结果。"
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "3843fc2a4cd52b38e47208c9cff2c4de59883a4972b9cddbcc881b58776e1825"
+  }
+}

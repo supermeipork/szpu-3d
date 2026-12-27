@@ -1,0 +1,23 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  X-Frame-Options: SAMEORIGIN
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/models/*
+  Cache-Control: public, max-age=0, must-revalidate
+/photos/*
+  Cache-Control: public, max-age=0, must-revalidate
+/thumbs/*
+  Cache-Control: public, max-age=0, must-revalidate
+/survey/*
+  Cache-Control: public, max-age=0, must-revalidate
+/gallery/*
+  Cache-Control: public, max-age=0, must-revalidate
+/pairs/*
+  Cache-Control: public, max-age=0, must-revalidate
+/around/*
+  Cache-Control: public, max-age=0, must-revalidate
+/paths/*
+  Cache-Control: public, max-age=0, must-revalidate

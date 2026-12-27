@@ -1,0 +1,662 @@
+[
+  {
+    "slug": "gate",
+    "view": 1,
+    "name": "西丽湖园区正门",
+    "short": "正门",
+    "artist": "马太炜",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/D/E9/44/8756D93A00D6388847CDAC168CF_169813F9_A6FFC.jpg",
+    "width": 2048,
+    "height": 1536,
+    "lens": 28.3846,
+    "near": 10.41,
+    "far": 570,
+    "focus": [
+      0.503,
+      0.618
+    ],
+    "eye": [
+      390.2186,
+      6.7082,
+      8.632
+    ],
+    "aim": [
+      354,
+      5.4429,
+      10.317
+    ],
+    "vertices": 12155,
+    "faces": 23809
+  },
+  {
+    "slug": "willow",
+    "view": 22,
+    "name": "柳园 · F、G 栋",
+    "short": "柳园院落",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/D/C4/97/3EDA0F1AEC4E893487F14258557_F0C75913_7703E.jpg",
+    "width": 2048,
+    "height": 1365,
+    "lens": 27.15,
+    "near": 6.28,
+    "far": 370,
+    "focus": [
+      0.509,
+      0.545
+    ],
+    "eye": [
+      -8.19,
+      340.01,
+      8.4
+    ],
+    "aim": [
+      -53.33,
+      346.18,
+      23.51
+    ],
+    "vertices": 9244,
+    "faces": 18009
+  },
+  {
+    "slug": "jun",
+    "view": 26,
+    "name": "均园 · E 栋",
+    "short": "均园 E 栋",
+    "artist": "深圳职业技术大学",
+    "source": "https://www.szpu.edu.cn/info/1422/23032.htm",
+    "original": "https://www.szpu.edu.cn/__local/3/FD/BA/C3D703108628FAC93B8BE365A23_B5CFBD65_A79C6.jpg",
+    "width": 2048,
+    "height": 1365,
+    "lens": 24.8775,
+    "near": 3.61,
+    "far": 290,
+    "focus": [
+      0.506,
+      0.465
+    ],
+    "eye": [
+      -181.6982,
+      216.186,
+      29.2318
+    ],
+    "aim": [
+      -197.184,
+      235.6141,
+      32.0143
+    ],
+    "vertices": 20747,
+    "faces": 41025
+  },
+  {
+    "slug": "college",
+    "view": 22,
+    "name": "柳园 · 水木书院",
+    "short": "水木书院",
+    "artist": "深圳职业技术大学",
+    "source": "https://www.szpu.edu.cn/info/1424/23096.htm",
+    "original": "https://www.szpu.edu.cn/__local/5/13/41/3EEAEBCAC5B25C158DADAEA4F49_7584E014_89D5E.jpg",
+    "width": 2048,
+    "height": 1365,
+    "lens": 38,
+    "near": 5.5,
+    "far": 144,
+    "focus": [
+      0.551,
+      0.526
+    ],
+    "eye": [
+      -60.74,
+      347.37,
+      9.97
+    ],
+    "aim": [
+      -73,
+      352.17,
+      11.86
+    ],
+    "vertices": 14879,
+    "faces": 29274
+  },
+  {
+    "slug": "residence",
+    "view": 7,
+    "name": "柳园 · A、B 栋",
+    "short": "柳园双塔",
+    "artist": "马太炜",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/0/BD/43/6F2B3C89E1704D438B7F8543AFA_36361051_A3915.jpg",
+    "width": 2048,
+    "height": 1151,
+    "lens": 25.65,
+    "near": 37,
+    "far": 1470,
+    "focus": [
+      0.43,
+      0.484
+    ],
+    "eye": [
+      -17.547,
+      104.304,
+      37.639
+    ],
+    "aim": [
+      78.282,
+      352.408,
+      41.764
+    ],
+    "vertices": 6208,
+    "faces": 11976
+  },
+  {
+    "slug": "chongli",
+    "view": 27,
+    "name": "柳园 · 崇理书院",
+    "short": "崇理书院",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/F/3D/72/203B5232D5E9B7BF0C4B015C7FD_6EE79390_A0380.jpg",
+    "width": 2048,
+    "height": 1366,
+    "lens": 15.148,
+    "near": 5.82,
+    "far": 410,
+    "focus": [
+      0.54,
+      0.562
+    ],
+    "eye": [
+      27.82,
+      288.42,
+      7.3
+    ],
+    "aim": [
+      53.61,
+      317.88,
+      29.69
+    ],
+    "vertices": 8828,
+    "faces": 17169
+  },
+  {
+    "slug": "lane",
+    "view": 13,
+    "name": "正业路",
+    "short": "正业路",
+    "artist": "深圳职业技术大学",
+    "source": "https://www.szpu.edu.cn/info/1423/23094.htm",
+    "original": "https://www.szpu.edu.cn/__local/1/3C/EA/05C28ED1A17D7EFB001A70AD3AD_CB12E4B2_10EACF.jpg",
+    "width": 2048,
+    "height": 1365,
+    "lens": 25,
+    "near": 2.9,
+    "far": 210,
+    "focus": [
+      0.51,
+      0.506
+    ],
+    "eye": [
+      103,
+      -163,
+      5.03
+    ],
+    "aim": [
+      99,
+      -40,
+      3.5
+    ],
+    "vertices": 20791,
+    "faces": 41012
+  },
+  {
+    "slug": "lake",
+    "view": 3,
+    "name": "东湖",
+    "short": "东湖",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/2/0F/33/0C1F3421E3D05DF4B3EDB18D7DD_5815F00B_B2515.jpg",
+    "width": 2048,
+    "height": 1533,
+    "lens": 27,
+    "near": 19.4,
+    "far": 720,
+    "focus": [
+      0.486,
+      0.502
+    ],
+    "eye": [
+      136,
+      10,
+      96
+    ],
+    "aim": [
+      4,
+      164,
+      5
+    ],
+    "vertices": 9086,
+    "faces": 17685
+  },
+  {
+    "slug": "island",
+    "view": 19,
+    "name": "东湖 · 题刻",
+    "short": "东湖题刻",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/2/99/E4/77A461EE8439689212528E2A821_855FC954_90A87.jpg",
+    "width": 2048,
+    "height": 1366,
+    "lens": 25,
+    "near": 3.18,
+    "far": 248,
+    "focus": [
+      0.608,
+      0.507
+    ],
+    "eye": [
+      45,
+      65.18,
+      1.96
+    ],
+    "aim": [
+      49.2,
+      71,
+      1.76
+    ],
+    "vertices": 8494,
+    "faces": 16518
+  },
+  {
+    "slug": "promenade",
+    "view": 12,
+    "name": "正德路",
+    "short": "正德路",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/9/4A/EA/61162FAB90386B0A206F18580B3_D0244B83_D4E28.jpg",
+    "width": 2048,
+    "height": 1366,
+    "lens": 23,
+    "near": 3.52,
+    "far": 182,
+    "focus": [
+      0.5,
+      0.562
+    ],
+    "eye": [
+      331,
+      5.38,
+      1.71
+    ],
+    "aim": [
+      303,
+      5.45,
+      4.98
+    ],
+    "vertices": 21336,
+    "faces": 42171
+  },
+  {
+    "slug": "motto",
+    "view": 12,
+    "name": "正德路 · 校训石",
+    "short": "校训石",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/1/2B/2D/BCF58BDE0BAE8ABDFB599F18913_2298D613_C32C3.jpg",
+    "width": 2048,
+    "height": 1365,
+    "lens": 29,
+    "near": 2.68,
+    "far": 155,
+    "focus": [
+      0.489,
+      0.489
+    ],
+    "eye": [
+      336,
+      5.55,
+      4.78
+    ],
+    "aim": [
+      316,
+      5.5,
+      2.47
+    ],
+    "vertices": 13260,
+    "faces": 25995
+  },
+  {
+    "slug": "globe",
+    "view": 17,
+    "name": "群英谱雕塑",
+    "short": "群英谱",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/8/00/6A/A33E34927E2275D9990A354AB68_6C0EF027_E4134.jpg",
+    "width": 2048,
+    "height": 1366,
+    "lens": 24,
+    "near": 4.18,
+    "far": 154,
+    "focus": [
+      0.5,
+      0.527
+    ],
+    "eye": [
+      216.32,
+      4.45,
+      2.63
+    ],
+    "aim": [
+      225.23,
+      5.5,
+      1.91
+    ],
+    "vertices": 13859,
+    "faces": 27220
+  },
+  {
+    "slug": "houde",
+    "view": 2,
+    "name": "厚德楼",
+    "short": "厚德楼",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/6/67/50/5E3150213ACD97F24828B32E526_BA7D95E5_A587B.jpg",
+    "width": 2048,
+    "height": 1365,
+    "lens": 28,
+    "near": 19.21,
+    "far": 862,
+    "focus": [
+      0.519,
+      0.511
+    ],
+    "eye": [
+      287,
+      -20,
+      50
+    ],
+    "aim": [
+      150,
+      4.7,
+      13
+    ],
+    "vertices": 10159,
+    "faces": 19851
+  },
+  {
+    "slug": "clock",
+    "view": 16,
+    "name": "厚德楼 · 钟塔",
+    "short": "钟塔",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/C/66/FF/D58B598564365A3D038DACFA67F_799405CC_979F1.jpg",
+    "width": 2048,
+    "height": 1365,
+    "lens": 29,
+    "near": 20.4,
+    "far": 1060,
+    "focus": [
+      0.724,
+      0.508
+    ],
+    "eye": [
+      190.51,
+      8.31,
+      42.3
+    ],
+    "aim": [
+      174.61,
+      22.48,
+      38.96
+    ],
+    "vertices": 8108,
+    "faces": 15754
+  },
+  {
+    "slug": "rixin",
+    "view": 4,
+    "name": "日新楼",
+    "short": "日新楼",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/5/F3/B3/CE6968FEE58E0E23BDC57419272_B033DD6C_BCBB0.jpg",
+    "width": 2048,
+    "height": 1365,
+    "lens": 28,
+    "near": 27,
+    "far": 750,
+    "focus": [
+      0.502,
+      0.46
+    ],
+    "eye": [
+      165,
+      -142,
+      72
+    ],
+    "aim": [
+      38,
+      -84,
+      12
+    ],
+    "vertices": 10991,
+    "faces": 21516
+  },
+  {
+    "slug": "flame",
+    "view": 18,
+    "name": "思维火焰雕塑",
+    "short": "思维火焰",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/C/E0/72/B0BD72A7E98C357838C8478CC64_C47B2BFF_9B114.jpg",
+    "width": 2048,
+    "height": 1366,
+    "lens": 31,
+    "near": 3.19,
+    "far": 213,
+    "focus": [
+      0.493,
+      0.51
+    ],
+    "eye": [
+      54.45,
+      -103.35,
+      1.59
+    ],
+    "aim": [
+      66,
+      -108,
+      3.16
+    ],
+    "vertices": 11573,
+    "faces": 22681
+  },
+  {
+    "slug": "plaza",
+    "view": 5,
+    "name": "大运广场",
+    "short": "大运广场",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/F/9D/F1/EECDDBCA91427D267B0669FC181_A7903AD1_6083B.jpg",
+    "width": 2048,
+    "height": 766,
+    "lens": 27,
+    "near": 32.1,
+    "far": 790,
+    "focus": [
+      0.5,
+      0.563
+    ],
+    "eye": [
+      69,
+      -98,
+      40
+    ],
+    "aim": [
+      193,
+      -98,
+      9
+    ],
+    "vertices": 7219,
+    "faces": 14004
+  },
+  {
+    "slug": "stadium",
+    "view": 8,
+    "name": "田径运动场",
+    "short": "田径场",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/6/E6/B1/C4DF8573120C331AE15A99E785C_CE1B9171_54018.jpg",
+    "width": 2048,
+    "height": 820,
+    "lens": 21,
+    "near": 7.12,
+    "far": 870,
+    "focus": [
+      0.51,
+      0.56
+    ],
+    "eye": [
+      -10,
+      267,
+      160
+    ],
+    "aim": [
+      -235,
+      388,
+      10.48
+    ],
+    "vertices": 10448,
+    "faces": 20502
+  },
+  {
+    "slug": "gewuyuan",
+    "view": 9,
+    "name": "格物园 E 座",
+    "short": "格物园",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/A/50/8E/D7534834925F8FB52FECB800D59_C50D581C_76A24.jpg",
+    "width": 1798,
+    "height": 1197,
+    "lens": 27.5,
+    "near": 66,
+    "far": 1200,
+    "focus": [
+      0.52,
+      0.498
+    ],
+    "eye": [
+      -209,
+      354,
+      98.48
+    ],
+    "aim": [
+      -348,
+      493,
+      42.48
+    ],
+    "vertices": 10048,
+    "faces": 19629
+  },
+  {
+    "slug": "gym",
+    "view": 10,
+    "name": "体育馆与体育公园",
+    "short": "体育馆",
+    "artist": "陆嘉荣",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/F/5C/9F/F63796780C2B50B580977A6B040_4B5EFA13_B3324.jpg",
+    "width": 1898,
+    "height": 1264,
+    "lens": 23,
+    "near": 46,
+    "far": 1300,
+    "focus": [
+      0.51,
+      0.532
+    ],
+    "eye": [
+      -180,
+      260,
+      81
+    ],
+    "aim": [
+      -124,
+      419,
+      16.48
+    ],
+    "vertices": 6963,
+    "faces": 13464
+  },
+  {
+    "slug": "campus",
+    "view": 0,
+    "name": "西丽湖园区全景",
+    "short": "园区全景",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/1/7F/F4/BCEE1C2AABA653FAAF3AF1E901D_D266ECBA_86525.jpg",
+    "width": 2048,
+    "height": 866,
+    "lens": 21,
+    "near": 81,
+    "far": 2350,
+    "focus": [
+      0.5,
+      0.51
+    ],
+    "eye": [
+      528,
+      4,
+      77
+    ],
+    "aim": [
+      225,
+      29,
+      1
+    ],
+    "vertices": 7490,
+    "faces": 14587
+  },
+  {
+    "slug": "tablet",
+    "view": 1,
+    "name": "正门 · 校名墙",
+    "short": "校名墙",
+    "artist": "张雷",
+    "source": "https://www.szpu.edu.cn/info/1010/20913.htm",
+    "original": "https://www.szpu.edu.cn/__local/5/64/96/C602619711C8AE312CDB9C243D7_9A5F90B7_9D73C.jpg",
+    "width": 2048,
+    "height": 1366,
+    "lens": 24,
+    "near": 3.04,
+    "far": 201,
+    "focus": [
+      0.49,
+      0.521
+    ],
+    "eye": [
+      360,
+      2.93,
+      1.63
+    ],
+    "aim": [
+      355.8,
+      5.54,
+      2.51
+    ],
+    "vertices": 8014,
+    "faces": 15548
+  }
+]

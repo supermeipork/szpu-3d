@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#183338" />
+    <meta
+      name="description"
+      content="从深圳职业技术大学西丽湖园区的三维全景出发，自由漫游校园，沿柳园和均园的坡道走到宿舍。可切换实景视角，参考校方照片。"
+    />
+    <title>深圳职业技术大学 · 三维校园漫游</title>
+    <meta property="og:title" content="深圳职业技术大学 · 三维校园漫游" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="在西丽湖三维校园中旋转、缩放，或沿柳园和均园的坡道自由行走。选择实景视角可查看校方照片。"
+    />
+    <meta
+      property="og:image"
+      content="https://szpus.zhongmengdong.tech/photos/east0.webp"
+    />
+    <link rel="icon" href="/mark.svg" />
+    <link
+      rel="preload"
+      href="/name.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/explore.css" />
+    <link rel="stylesheet" href="/src/film.css" />
+    <link rel="stylesheet" href="/src/around.css" />
+    <link rel="stylesheet" href="/src/pairs.css" />
+  </head>
+  <body class="loading" data-view="model">
+    <main id="app">
+      <div id="scene"></div>
+      <div id="photoScene" hidden></div>
+      <div id="film" hidden></div>
+      <button id="openAround" title="环顾附近站点" aria-label="打开沿途站点的 360° 全景" aria-haspopup="dialog" aria-controls="lookaround"><span data-icon="sphere"></span>360°</button>
+      <button id="filmFit" data-icon="eye" aria-label="查看完整画面"></button>
+      <picture>
+        <source id="compactOverview" media="(max-width: 760px)" srcset="/models/east-overview.webp" />
+        <img id="poster" src="/photos/east0.webp" fetchpriority="high" alt="" />
+      </picture>
+      <div class="shade"></div>
+      <div id="pins" aria-label="模型中的地标"></div>
+      <header>
+        <div class="identity">
+          <img src="/mark.svg" width="51" height="51" alt="" />
+          <div>
+            <span>深圳职业技术大学</span
+            ><small>Shenzhen Polytechnic University</small>
+          </div>
+        </div>
+        <div class="chooser">
+          <button
+            id="campus"
+            aria-expanded="false"
+            aria-controls="campuses"
+          ></button>
+          <div class="panel" id="campuses" hidden></div>
+        </div>
+        <div id="modes" role="group" aria-label="浏览方式">
+          <button id="showModel" aria-pressed="true"><span data-icon="model"></span>三维漫游</button>
+          <button id="showPhoto" aria-pressed="false"><span data-icon="camera"></span>实景视角</button>
+        </div>
+        <div class="utilities">
+          <div
+            id="lights"
+            class="bar real"
+            role="group"
+            aria-label="光照时段"
+          ></div>
+          <button
+            id="share"
+            class="circle"
+            data-icon="share"
+            aria-label="复制当前视角链接"
+          ></button>
+          <button
+            id="full"
+            class="circle"
+            data-icon="full"
+            aria-label="全屏浏览"
+          ></button>
+          <button
+            id="info"
+            class="circle"
+            data-icon="info"
+            aria-label="操作和模型说明"
+          ></button>
+        </div>
+      </header>
+      <div id="approaches" role="group" aria-label="步行至宿舍区">
+        <button data-route="willow"><span data-icon="walk"></span>柳园上坡<span class="trail-arrow" data-icon="northeast"></span></button>
+        <button data-route="jun"><span data-icon="walk"></span>均园上坡<span class="trail-arrow" data-icon="northeast"></span></button>
+      </div>
+      <aside class="rail real" aria-label="视角工具">
+        <button class="circle" id="fitPhoto" aria-label="查看完整画面" data-icon="eye"></button>
+        <button class="circle" id="restorePhoto" aria-label="复位实景视角" data-icon="rotate"></button>
+        <button id="compass" aria-label="转向正北">
+          <svg viewBox="0 0 60 60" aria-hidden="true">
+            <circle
+              cx="30"
+              cy="30"
+              r="28"
+              fill="none"
+              stroke="#fff"
+              stroke-opacity=".62"
+            />
+            <path d="M5 30H9M51 30h4M30 51v4" stroke="#fff" />
+            <text
+              x="30"
+              y="13.6"
+              text-anchor="middle"
+              fill="white"
+              font-size="9"
+              font-weight="700"
+            >
+              N
+            </text>
+            <path fill="#ff5361" d="M30 16 23 34 30 31 37 34Z" />
+            <path fill="#fff" d="M30 48 23 34 30 31 37 34Z" />
+          </svg>
+        </button>
+        <div class="bar tools paths">
+          <button
+            id="mapToggle"
+            aria-controls="orientation"
+            data-icon="plan"
+            aria-expanded="false"
+            aria-label="打开园区地图"
+          ></button>
+          <button
+            id="walk"
+            data-icon="walk"
+            aria-pressed="false"
+            aria-label="切换到地面视角"
+          ></button>
+        </div>
+        <div class="bar tools">
+          <button
+            id="label"
+            data-icon="label"
+            aria-label="隐藏地标"
+            aria-pressed="true"
+          ></button>
+          <button id="home" data-icon="home" aria-label="回到园区全景"></button>
+        </div>
+        <div class="bar tools">
+          <button id="plus" data-icon="plus" aria-label="放大"></button>
+          <button id="minus" data-icon="minus" aria-label="缩小"></button>
+        </div>
+      </aside>
+      <button id="returnPhoto" hidden><span data-icon="left"></span>返回实景</button>
+      <section class="real" id="orientation" aria-label="园区地图" hidden>
+        <div class="map-head">
+          <h2>园区地图</h2>
+          <button
+            id="mapClose"
+            data-icon="close"
+            aria-label="收起地图"
+          ></button>
+        </div>
+        <div class="map-frame">
+          <img
+            alt="园区三维模型正投影"
+            id="ortho"
+            src="/atlas/east.webp"
+            loading="lazy"
+            draggable="false"
+          />
+          <div id="mapLabels"></div>
+          <span id="heading" aria-hidden="true"
+            ><svg viewBox="0 0 28 28">
+              <path
+                d="M14 2 L25 25 14 20 3 25 Z"
+                stroke="white"
+                stroke-width="2.2"
+                stroke-linejoin="round"
+                fill="#d52541"
+              /></svg
+          ></span>
+          <span id="mapNorth" aria-hidden="true">N</span>
+          <span id="scale">100 米</span>
+        </div>
+        <p>选择地标切换视角，点选空地开始步行</p>
+      </section>
+      <div id="stick" role="group" aria-label="拖动摇杆行走" hidden>
+        <i></i>
+      </div>
+      <button id="fly" hidden>返回航拍</button>
+      <section id="itinerary" hidden aria-label="上坡路线">
+        <button id="routePlay" aria-label="暂停行走"></button>
+        <div class="seek">
+          <div><b id="routeLocation"></b><span id="travelled"></span></div>
+          <input id="track" aria-label="步行进度" type="range" min="0" max="1000" value="0" />
+        </div>
+        <button id="routeNext"></button>
+        <button id="freeWalk">自由走</button>
+      </section>
+      <div class="readout">
+        <div class="counter" aria-hidden="true"><span id="currentNo">01</span><i></i><span id="totalNo">28</span></div>
+        <div id="titleline">
+          <h1 id="title">西丽湖园区</h1>
+          <button
+            id="details"
+            aria-label="查看地标简介"
+            aria-expanded="false"
+            aria-controls="description"
+            data-icon="info"
+          ></button>
+        </div>
+        <div class="address">
+          <span id="locationIcon"></span><span id="address"></span>
+          <a id="byline" hidden target="_blank" rel="noopener">查看出处</a>
+          <button id="comparePhoto" hidden aria-label="对照校方照片和三维模型" aria-haspopup="dialog" aria-controls="pair"><span data-icon="compare"></span><span><span class="widePair">模型</span>对照</span></button>
+        </div>
+        <div id="description" hidden>
+          <p id="caption"></p>
+          <a id="aboutSite" rel="noopener" target="_blank"
+            ><span>校方资料</span
+            ><span id="externalIcon" aria-hidden="true"></span
+          ></a>
+          <a id="panoLink" rel="noopener" target="_blank" hidden><span>校方全景</span><span data-icon="external" aria-hidden="true"></span></a>
+        </div>
+      </div>
+      <div id="status" role="status" hidden></div>
+      <div class="loader" id="loader" role="status">
+        <span id="progress">正在载入三维校园</span>
+        <div><i></i></div>
+      </div>
+      <div id="fallback" hidden>
+        <span id="fallbackMessage">模型图集</span> <button id="retry">重试三维模式</button>
+      </div>
+      <footer>
+        <button class="tour" id="tour"></button>
+        <nav aria-label="地标视角">
+          <button id="prev" data-icon="left" aria-label="上一处地标"></button>
+          <div id="strip"></div>
+          <button id="next" data-icon="right" aria-label="下一处地标"></button>
+        </nav>
+      </footer>
+      <div class="credits">
+        <span id="statusNote">独立制作 · 近似复原</span>　<a id="osmCredit"
+          href="https://www.openstreetmap.org/copyright"
+          target="_blank"
+          rel="noopener"
+          >© OpenStreetMap contributors</a
+        >
+      </div>
+      <dialog id="guide" aria-labelledby="guide-title">
+        <button class="close" aria-label="关闭" data-icon="close"></button>
+        <h2 id="guide-title">漫游校园</h2>
+        <p class="sources"><a href="/guide.pdf" target="_blank" rel="noopener">打开西丽湖园区导览册</a>　PDF · 8 页</p>
+        <h3>三维漫游</h3>
+        <p>
+          打开首页即可俯瞰西丽湖园区。点地标或下方缩略图前往对应位置。选择「自动漫游」按顺序参观，拖动场景即可接管镜头。右上角可切换白天、黄昏和夜晚。上坡影片和全景只展示日景。
+        </p>
+        <div class="tips">
+          <div><b>旋转</b>拖动或单指滑动</div>
+          <div><b>缩放</b>滚轮或双指捏合</div>
+          <div><b>平移</b>右键拖动或双指滑动</div>
+          <div><b>靠近</b>双击地面</div>
+          <div><b>切换</b>键盘左右方向键</div>
+          <div><b>全景</b>按 Home 键</div>
+        </div>
+        <p>
+          点击右侧的行人图标进入地面视角。拖动屏幕环顾四周，用摇杆、方向键或 WASD 行走。双指、滚轮或加减键可缩放，按 Home 恢复常规视野，按 Esc 返回航拍。点地图图标可查看位置和朝向，也可以选一处空地开始步行。模型中的通行范围仅作演示。分享按钮可以复制当前航拍视角或步行位置。
+        </p>
+        <h3>柳园和均园</h3>
+        <p>选择「柳园上坡」或「均园上坡」进入三维步行路线。两段无声画面由 Blender 沿三维路线逐帧渲染。点画面暂停，拖动进度条可以换位置。点「360°」能在沿途八个机位环顾四周。用方向键或拖动转向，滚轮或双指缩放，按 Home 复位。选择「自由走」可在实时模型中继续走动。由全景进入时，朝向和缩放比例都会保留。路面坡度、岗亭的位置与外形、单车数量为推定。</p>
+        <details id="officialViews">
+          <summary>校方 360° 全景 · 20 处</summary>
+          <p>以下链接在新窗口打开学校的全景导览。不同机位的拍摄年份有差异，东湖宿舍楼拐角可见柳园双塔施工时的样子。均园附近可从球场上空转向东湖查看。</p>
+          <h4>空中看校园</h4>
+          <div id="airList"></div>
+          <h4>地面看校园</h4>
+          <div id="streetList"></div>
+        </details>
+        <h3>实景视角</h3>
+        <p>需要参考校方照片时，点「实景视角」。拖动可以小幅移动视角，放大后可以平移。双击放大或复位。点眼睛图标可隐藏工具、查看完整画面。单张照片只能估算景深，遮挡边缘可能失真。摄影署名和出处见各机位下方。</p>
+        <p>正门、柳园院落、均园 E 栋、柳园双塔和崇理书院可用「模型对照」。竖屏可以上下对照，横屏可以拖动白线，比较校方照片和 Blender 在估算机位的渲染。照片没有贴到对照模型上。</p>
+        <h3>关于模型</h3>
+        <p>
+          这是独立制作的校园外景，用 Blender
+          参考校方航拍、建筑照片和开放地图重建。重点为西丽湖园区，留仙洞与官龙山为概览。楼高、立面、植被、地形及周边建筑含估算，未还原室内。请以学校实际情况为准。
+        </p>
+        <h3>参考资料</h3>
+        <p class="sources">
+          校方校园风光　<a href="https://www.szpu.edu.cn/info/1010/20913.htm"
+            >西丽湖</a
+          >　<a href="https://www.szpu.edu.cn/info/1010/20912.htm">留仙洞</a
+          >　<a href="https://www.szpu.edu.cn/info/1010/20914.htm">官龙山</a
+          ><br />
+          地图数据　<a href="https://www.openstreetmap.org/copyright"
+            >© OpenStreetMap contributors · ODbL</a
+          >　<a href="/data/footprints.zip" download>数据摘录</a><br />
+          山体　<a href="https://registry.opendata.aws/terrain-tiles/"
+            >Mapzen Terrain Tiles · USGS</a
+          >　<a href="/data/sources.txt">完整来源</a><br />
+          立面与地面　<a href="https://polyhaven.com/license"
+            >Poly Haven · CC0</a
+          ><br />
+          天空　<a
+            href="https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky"
+            >Poly Haven · Kloofendal 48d</a
+          ><br />
+          字体　<a href="/OFL-MaShanZheng.txt">马善政毛笔楷书</a>、<a
+            href="/OFL-Noto.txt"
+            >思源宋体 / Noto Serif CJK</a
+          >
+        </p>
+      </dialog>
+    </main>
+    <dialog id="pair" aria-labelledby="pairTitle" aria-describedby="pairNote">
+      <div class="pairHead">
+        <button id="pairBack" aria-label="返回实景视角" autofocus><span data-icon="left"></span><span>实景视角</span></button>
+        <h2 id="pairTitle" aria-live="polite"></h2>
+        <div class="pairLinks">
+          <button id="pairShare" data-icon="share" aria-label="复制对照链接"></button>
+          <button id="pairExplore" aria-label="从这里进入三维漫游"><span data-icon="model"></span><span>三维漫游</span></button>
+        </div>
+      </div>
+      <div id="pairStage">
+        <div id="pairFrame" role="slider" aria-label="照片在画面中的占比" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0" aria-describedby="pairHint">
+          <div id="pairImages" aria-hidden="true"></div>
+          <div class="seam" aria-hidden="true"><span data-icon="split"></span></div>
+        </div>
+        <div id="pairStatus" role="status" hidden></div>
+        <button id="pairRetry" hidden>重新载入</button>
+      </div>
+      <div class="pairFoot">
+        <div class="pairNotes">
+          <p id="pairNote"></p>
+          <div><a id="pairAuthor" target="_blank" rel="noopener"></a><span>Blender 建模 · 机位估算</span></div>
+        </div>
+        <div class="pairTools" role="group" aria-label="模型对照工具">
+          <button id="pairMinus" data-icon="minus" aria-label="缩小对照画面"></button>
+          <button id="pairScale" aria-label="复位对照画面" title="复位对照画面">100%</button>
+          <button id="pairPlus" data-icon="plus" aria-label="放大对照画面"></button>
+          <button id="pairChange" aria-label="切换对照方式" data-icon="compare" hidden></button>
+          <div class="pairPager">
+            <button id="pairPrev" data-icon="left" aria-label="上一处对照"></button>
+            <span id="pairIndex"></span>
+            <button id="pairNext" data-icon="right" aria-label="下一处对照"></button>
+          </div>
+        </div>
+      </div>
+      <p id="pairHint">左侧是校方实景，右侧是三维模型。拖动分界线或按左右方向键对照。双指或滚轮缩放，放大后可拖动画面。</p>
+    </dialog>
+    <dialog id="lookaround" aria-labelledby="aroundTitle" aria-describedby="aroundNote">
+      <div id="aroundView" tabindex="0" role="group" aria-label="全景画面，用方向键转动，加减键缩放，Home 键复位"></div>
+      <div class="aroundTop">
+        <button id="aroundBack" class="aroundAction" autofocus><span data-icon="left"></span>步行路线</button>
+        <button id="aroundReset" class="circle" aria-label="复位全景" data-icon="rotate"></button>
+        <button id="aroundShare" class="circle" aria-label="复制全景视角链接" data-icon="share"></button>
+      </div>
+      <div id="aroundMessage" role="status" hidden></div>
+      <button id="aroundRetry" class="aroundAction" hidden>重新载入</button>
+      <div class="aroundBottom">
+        <div class="aroundText">
+          <div class="aroundSeries"><span id="aroundNumber"></span><span>360° 三维全景</span></div>
+          <h2 id="aroundTitle" aria-live="polite"></h2>
+        </div>
+        <div class="aroundNav" role="group" aria-label="全景站点">
+          <button id="aroundPrev" class="circle" data-icon="left" aria-label="上一处全景"></button>
+          <button id="aroundNext" class="circle" data-icon="right" aria-label="下一处全景"></button>
+          <button id="aroundWalk" class="aroundAction"><span data-icon="walk"></span>自由走</button>
+        </div>
+        <div id="aroundNote">坡度与岗亭为估算　<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+      </div>
+    </dialog>
+    <noscript>
+      <section class="offline">
+        <h1>深圳职业技术大学 · 西丽湖园区</h1>
+        <img src="/photos/east0.webp" alt="西丽湖园区三维俯瞰图" />
+        <p>您可以直接浏览导览册和两条步行路线。启用 JavaScript 后可在校园中自由行走。</p>
+        <p><a href="/guide.pdf">西丽湖园区导览册 · PDF</a></p>
+        <p><a href="/paths/willow.mp4">柳园上坡</a>　<a href="/paths/jun.mp4">均园上坡</a> · 三维重建</p>
+        <p><a href="/data/sources.txt">照片与数据来源</a></p>
+      </section>
+    </noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

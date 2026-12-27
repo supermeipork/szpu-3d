@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/mark.svg" />
+    <title>Render target</title>
+  </head>
+  <body style="margin: 0">
+    <script type="module">
+      import { World } from '/src/world.js'
+      import * as T from 'three'
+      window.T = T
+      const { OrthographicCamera } = T
+      import { frames } from '/src/plan.js'
+      window.w = new World(document.body)
+      await w.load(new URLSearchParams(location.search).get('key') || 'east')
+      window.plan = (key) => {
+        const [cx, cy, width] = frames[key],
+          r = width * 0.5
+        const camera = new OrthographicCamera(-r, r, r, -r, 0.1, 3200)
+        camera.position.set(cx, 360, -cy)
+        camera.up.set(0, 0, -1)
+        camera.lookAt(cx, 0, -cy)
+        w.shared.mirrorReady.value = 0
+        w.camera.position.copy(camera.position)
+        w.focusSun()
+        w.cycles?.(camera.position)
+        w.avenue?.(camera.position,0)
+        w.details?.(camera.position,false)
+        w.woods?.(null)
+        w.renderer.shadowMap.needsUpdate=true
+        w.sky.position.copy(camera.position)
+        w.renderer.render(w.scene, camera)
+        return w.el.toDataURL('image/webp', 0.87).split(',')[1]
+      }
+      document.body.dataset.ready = 'true'
+    </script>
+  </body>
+</html>

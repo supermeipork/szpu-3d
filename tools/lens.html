@@ -1,0 +1,13 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>body{margin:0;background:black}canvas{display:block;touch-action:none}</style>
+<link rel="icon" href="/mark.svg">
+<body>
+<script type="module">
+import catalog from '/src/catalog.json'
+import {PhotoView} from '/src/photograph.js'
+window.catalog=catalog
+window.photo=new PhotoView(document.body)
+await photo.load(catalog[0])
+document.body.dataset.ready='true'
+</script>

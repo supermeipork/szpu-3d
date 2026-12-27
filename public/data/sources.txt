@@ -1,0 +1,193 @@
+深圳职业技术大学三维校园漫游
+西丽湖园区 · 图像、模型与资料出处
+
+本项目独立制作，展示校园外景。西丽湖为主要重建区域，留仙洞与官龙山为概览。不同来源的拍摄日期不同。室内、实时施工及开放情况请以学校公布的信息为准。
+
+实景视角
+校方公开照片用作 22 个机位的投影纹理。保留原图比例与摄影署名，可点「查看原图」访问照片，点地标说明中的链接打开相册。照片版权归对应的摄影者和权利人所有。下文的开放数据及材质许可仅适用于各自标明的内容。
+每个机位有独立的透视相机和高低起伏的网格。深度通过单张照片估算，相机移动范围很小，原图未拍到的区域没有其他视角可供恢复。静止时保留原始网格，移动时仅沿原始投影射线调节深度，减少三角面翻转。边缘、枝叶、玻璃和前后物体交错处仍可能出现拉伸。查看完整画面可以回到原拍摄视角。
+
+模型对照
+校门、柳园 F 和 G 栋、均园 E 栋、崇理书院、柳园双塔五处可以左右拖动对照。左侧为实景，优先读取照片模型文件内的 JPEG，网络受限时使用预览。右侧为独立三维模型的 Cycles 渲染。使用相同的画幅和估算的镜头参数，未校正相机畸变或现场光线。楼层、外形及可见细节存在差异。
+
+三维漫游
+用 Blender 创建建筑、路面、湖岸、植被、车辆及配套设施。园区地图、三维机位预览和两段无声的坡道镜头来自模型。步行镜头用 Cycles 离线渲染，每秒 24 帧。自由行走使用实时光照和简化的远景，阴影、反光与树冠细节会略有不同。
+自由行走时，柳园和均园的坡道、柳园 F 与 G 栋院落和正门的地面遮蔽由模型几何计算。网页根据设备性能加载，天气与光照为模拟效果。
+实时黄昏与夜景中的地面照明按生活区模型内路灯、保安亭及门廊灯的位置计算。柳园与均园的窗光按玻璃面模拟，灯光分布与实际使用情况无关。柳园 A、B 栋的整体明暗参考 2021 年亮灯资料。
+八个 360° 机位采用三维场景渲染的等距柱状全景。正面细节来自同一相机位置的 2560 × 1920 透视渲染，使用 18.9 毫米焦距。网页版中的「校方全景」是学校另行发布的航拍与街景，拍摄时间不同，东湖宿舍楼拐角可见早期施工场地。
+建筑与道路的布局主要依据 OpenStreetMap 和校方实景资料。湖水和教学区为局部高度基准。远山参考公开高程数据，生活区坡度根据照片、建筑基座、相邻路口和地势手工调整。柳园的路线从正业路北段向上，均园的路线由正行路转入 D、E 栋之间。两处上坡、单车集中停放和保安亭来自在校视角反馈。坡度、岗亭位置及外观、路牌文字与车辆数量为推定。建筑高度、立面局部和植被也含估算，模型不作为实测图或实际通行指引。
+
+历史照片参考
+西丽湖 A、B 栋亮灯 · 2021 年 6 月，见文中「深圳职业技术学院」部分  https://www.sohu.com/a/471544236_121124337
+
+校方公开资料
+学校地理信息平台 · 西丽湖园区全景导览和航拍  https://gis.szpu.edu.cn/
+学生工作处 · 宿舍分布  https://xsc.szpu.edu.cn/info/1019/1451.htm
+水木书院  https://www.szpu.edu.cn/info/1424/23096.htm
+崇理书院  https://www.szpu.edu.cn/info/1424/23103.htm
+校园风光 · 西丽湖  https://www.szpu.edu.cn/info/1010/20913.htm
+校园风光 · 留仙洞  https://www.szpu.edu.cn/info/1010/20912.htm
+校园风光 · 官龙山  https://www.szpu.edu.cn/info/1010/20914.htm
+正德路  https://www.szpu.edu.cn/info/1423/23095.htm
+正业路  https://www.szpu.edu.cn/info/1423/23094.htm
+校训石  https://www.szpu.edu.cn/info/1421/23008.htm
+东湖与湖心岛  https://www.szpu.edu.cn/info/1421/23018.htm
+厚德楼  https://www.szpu.edu.cn/info/1422/23035.htm
+日新楼  https://www.szpu.edu.cn/info/1422/23034.htm
+思维火焰雕塑  https://www.szpu.edu.cn/info/1421/23017.htm
+格物园  https://www.szpu.edu.cn/info/1422/23033.htm
+均园  https://www.szpu.edu.cn/info/1422/23032.htm
+柳园  https://www.szpu.edu.cn/info/1422/23031.htm
+柳园公寓和餐厅  https://techx.szpu.edu.cn/xssh/shhj/ss.htm
+大运广场  https://www.szpu.edu.cn/info/1421/23104.htm
+体育场馆  https://tyb.szpu.edu.cn/cgzx/tycgzyjs.htm
+
+工程报道
+深圳新闻网 · 西丽湖园区柳园 A、B 栋地上层数  https://www.sznews.com/news/content/2021-04/06/content_24108052.htm
+深圳新闻网 · 格物园 E 座层数与双翼布局  https://www.sznews.com/news/content/mb/2022-02/14/content_24931891.htm
+
+地图与地形
+© OpenStreetMap contributors, licensed under ODbL 1.0. https://www.openstreetmap.org/copyright
+https://www.openstreetmap.org/way/303303318
+https://www.openstreetmap.org/relation/17436625
+https://www.openstreetmap.org/relation/17436626
+https://www.openstreetmap.org/relation/3290940
+项目使用的本地坐标地图摘录及坐标换算见 /data/footprints.zip
+Mapzen Terrain Tiles was accessed on 2026-12-26 from https://registry.opendata.aws/terrain-tiles/
+Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.
+Data credits  https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+天空与材质
+Poly Haven CC0  https://polyhaven.com/license
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+https://polyhaven.com/a/leafy_grass
+https://polyhaven.com/a/clean_asphalt
+https://polyhaven.com/a/concrete_pavement_02
+https://polyhaven.com/a/concrete_wall_007
+https://polyhaven.com/a/worn_rock_natural_01
+https://polyhaven.com/a/bark_brown_02
+https://polyhaven.com/a/island_tree_01
+
+字体、图形与软件
+Ma Shan Zheng  /OFL-MaShanZheng.txt
+Noto Serif CJK 与 Noto Sans CJK  /OFL-Noto.txt
+入口拱门图形为本项目自绘。植物叶簇和棕榈叶通过 Blender 建模与渲染。
+Blender  https://www.blender.org/
+Three.js  https://threejs.org/
+Meshoptimizer  https://github.com/zeux/meshoptimizer
+
+单目相对深度估计  https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf
+本机计算使用该模型的 Apache 2.0 版小型权重，网页不含模型权重。
+网页三维引擎开源许可  /data/software-licenses.txt
+
+校方全景导览链接
+东湖上空　https://gis.szpu.edu.cn/pano/#/?panoid=15557
+球场上空　https://gis.szpu.edu.cn/pano/#/?panoid=15559
+正门航拍　https://gis.szpu.edu.cn/pano/#/?panoid=15554
+厚德楼门前上空　https://gis.szpu.edu.cn/pano/#/?panoid=15555
+大运广场上空　https://gis.szpu.edu.cn/pano/#/?panoid=15556
+体育馆上空　https://gis.szpu.edu.cn/pano/#/?panoid=15558
+东湖宿舍楼拐角　https://gis.szpu.edu.cn/pano/#/?panoid=14177
+东湖边十字路口　https://gis.szpu.edu.cn/pano/#/?panoid=14175
+柳园餐厅湖侧　https://gis.szpu.edu.cn/pano/#/?panoid=14176
+柳园餐厅入口　https://gis.szpu.edu.cn/pano/#/?panoid=14195
+园区校门　https://gis.szpu.edu.cn/pano/#/?panoid=14170
+厚德楼前广场　https://gis.szpu.edu.cn/pano/#/?panoid=14171
+大运广场　https://gis.szpu.edu.cn/pano/#/?panoid=14172
+日新楼　https://gis.szpu.edu.cn/pano/#/?panoid=14239
+图书馆　https://gis.szpu.edu.cn/pano/#/?panoid=14201
+体育馆　https://gis.szpu.edu.cn/pano/#/?panoid=14181
+足球场　https://gis.szpu.edu.cn/pano/#/?panoid=14179
+篮球场　https://gis.szpu.edu.cn/pano/#/?panoid=14180
+信息楼　https://gis.szpu.edu.cn/pano/#/?panoid=14221
+信息楼拐角　https://gis.szpu.edu.cn/pano/#/?panoid=14173
+
+实景投影机位与摄影署名
+
+01　西丽湖园区正门　马太炜
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/D/E9/44/8756D93A00D6388847CDAC168CF_169813F9_A6FFC.jpg
+
+02　柳园 · F、G 栋　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/D/C4/97/3EDA0F1AEC4E893487F14258557_F0C75913_7703E.jpg
+
+03　均园 · E 栋　深圳职业技术大学
+相册　https://www.szpu.edu.cn/info/1422/23032.htm
+原图　https://www.szpu.edu.cn/__local/3/FD/BA/C3D703108628FAC93B8BE365A23_B5CFBD65_A79C6.jpg
+
+04　柳园 · 水木书院　深圳职业技术大学
+相册　https://www.szpu.edu.cn/info/1424/23096.htm
+原图　https://www.szpu.edu.cn/__local/5/13/41/3EEAEBCAC5B25C158DADAEA4F49_7584E014_89D5E.jpg
+
+05　柳园 · A、B 栋　马太炜
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/0/BD/43/6F2B3C89E1704D438B7F8543AFA_36361051_A3915.jpg
+
+06　柳园 · 崇理书院　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/F/3D/72/203B5232D5E9B7BF0C4B015C7FD_6EE79390_A0380.jpg
+
+07　正业路　深圳职业技术大学
+相册　https://www.szpu.edu.cn/info/1423/23094.htm
+原图　https://www.szpu.edu.cn/__local/1/3C/EA/05C28ED1A17D7EFB001A70AD3AD_CB12E4B2_10EACF.jpg
+
+08　东湖　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/2/0F/33/0C1F3421E3D05DF4B3EDB18D7DD_5815F00B_B2515.jpg
+
+09　东湖 · 题刻　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/2/99/E4/77A461EE8439689212528E2A821_855FC954_90A87.jpg
+
+10　正德路　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/9/4A/EA/61162FAB90386B0A206F18580B3_D0244B83_D4E28.jpg
+
+11　正德路 · 校训石　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/1/2B/2D/BCF58BDE0BAE8ABDFB599F18913_2298D613_C32C3.jpg
+
+12　群英谱雕塑　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/8/00/6A/A33E34927E2275D9990A354AB68_6C0EF027_E4134.jpg
+
+13　厚德楼　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/6/67/50/5E3150213ACD97F24828B32E526_BA7D95E5_A587B.jpg
+
+14　厚德楼 · 钟塔　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/C/66/FF/D58B598564365A3D038DACFA67F_799405CC_979F1.jpg
+
+15　日新楼　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/5/F3/B3/CE6968FEE58E0E23BDC57419272_B033DD6C_BCBB0.jpg
+
+16　思维火焰雕塑　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/C/E0/72/B0BD72A7E98C357838C8478CC64_C47B2BFF_9B114.jpg
+
+17　大运广场　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/F/9D/F1/EECDDBCA91427D267B0669FC181_A7903AD1_6083B.jpg
+
+18　田径运动场　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/6/E6/B1/C4DF8573120C331AE15A99E785C_CE1B9171_54018.jpg
+
+19　格物园 E 座　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/A/50/8E/D7534834925F8FB52FECB800D59_C50D581C_76A24.jpg
+
+20　体育馆与体育公园　陆嘉荣
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/F/5C/9F/F63796780C2B50B580977A6B040_4B5EFA13_B3324.jpg
+
+21　西丽湖园区全景　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/1/7F/F4/BCEE1C2AABA653FAAF3AF1E901D_D266ECBA_86525.jpg
+
+22　正门 · 校名墙　张雷
+相册　https://www.szpu.edu.cn/info/1010/20913.htm
+原图　https://www.szpu.edu.cn/__local/5/64/96/C602619711C8AE312CDB9C243D7_9A5F90B7_9D73C.jpg
