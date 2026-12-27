@@ -38,7 +38,7 @@
 
 ## Blender 工程与交付物
 
-Git 仓库包含完整网页、建模脚本和网页所需的资源。体积较大的原生工程与中间素材独立打包，见[项目发行页](https://github.com/supermeipork/szpu-3d/releases)。只想浏览校园可以直接跳到[本地运行](#本地浏览与构建)。
+Git 仓库包含完整网页、建模脚本和网页所需的资源。要编辑 Blender 场景，请从[发行页](https://github.com/supermeipork/szpu-3d/releases/latest)下载 [SZPU-source.zip](https://github.com/supermeipork/szpu-3d/releases/latest/download/SZPU-source.zip)，内含下表六个基础场景和原始资料。只想浏览校园可以直接跳到[本地运行](#本地浏览与构建)。
 
 用 Blender 5.2 LTS 打开 `model/` 中的工程，纹理已打包。选定相机后按 Ctrl 加数字键盘 0 切换，F12 渲染。在照片工程里，第 1 帧显示原始构图。用空格播放第 1 至 192 帧，相机小幅横移并逐渐收窄视野，避免露出照片以外的空白。可以在「形态键」里检查原始估深和移镜深度。脚本重建会替换同名的生成文件，手工修改请另存。
 
@@ -51,7 +51,9 @@ Git 仓库包含完整网页、建模脚本和网页所需的资源。体积较�
 | `SZPU-west.blend` | 留仙洞外景概览，8 个相机 |
 | `SZPU-north.blend` | 官龙山外景概览，5 个相机 |
 
-`delivery/` 保存 16 张 PNG、PDF 导览册、源码包、静态网站包和校验表。视频位于 `public/paths/`，全景位于 `public/around/`。源码包包含编辑所需的工程、脚本、材质、模型、开放地图和现成的投影网格。逐帧渲染的 PNG 等临时文件保存在 `build/`，不随包分发。
+另有一份[可编辑的短片分镜](https://github.com/supermeipork/szpu-3d/releases/latest/download/SZPU-Film.blend)。在 Blender 5.2 的场景菜单可切换横竖屏。每条时间轴有 768 帧、十二个相机标记，按空格预览，按 F12 渲染当前帧。音乐和环境拟音使用 OpenAI Sound 为本项目生成，并打包在工程内。两段上坡的完整成片可以从[发行页](https://github.com/supermeipork/szpu-3d/releases/latest)分别下载。
+
+完整工程包的 `delivery/` 保存 16 张 PNG、PDF 导览册和宣传原稿，视频位于 `public/paths/`，全景位于 `public/around/`。逐帧渲染的 PNG 等临时文件保存在 `build/`，不随包分发。要核对下载内容，可在同一目录放置[校验表](https://github.com/supermeipork/szpu-3d/releases/latest/download/SHA256SUMS)，在支持 GNU coreutils 的终端中运行 `sha256sum --check --ignore-missing SHA256SUMS`。
 
 ## 本地浏览与构建
 
@@ -163,6 +165,12 @@ WebKit 的触摸测试使用 iPhone 14 的视口和触摸参数。需要 Playwri
 .venv/bin/python tools/pair_test.py http://127.0.0.1:5287/ --engine webkit
 .venv/bin/python tools/around_test.py http://127.0.0.1:5287/ --engine webkit
 ```
+
+## GitHub 素材与发行包
+
+在完整工程包内，`tools/press.py` 用 `delivery/` 下的原始三维渲染排版封面、明信片、A4 海报和地点图。工具依赖 Playwright Chromium、Noto CJK 与 Poppler。重新生成后，宣传包里的三种封面对应 `docs/media/article.jpg`、`square.jpg` 和 `community.jpg`。动画预览由 `tools/readme-reels.sh` 从两段上坡视频抽取。README 在窄屏选择另一种封面，在系统开启减少动态效果时使用静帧。
+
+只打包网站可运行 `.venv/bin/python tools/deliver.py --only web`。完整打包前请确认 Blender 场景的贴图已打包、工作目录的绝对路径已经清理。可通过 `--native-dir` 指向校验后的六份副本，用 `--out` 选择输出目录。
 
 下面的部署指令用于项目维护者发布本站。部署自己的副本时，请替换为自己的 Pages 项目名和域名。密钥只通过本地环境变量提供。
 

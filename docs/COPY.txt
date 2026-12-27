@@ -1,0 +1,137 @@
+回到西丽湖 · 深圳职业技术大学三维校园漫游
+
+打开校园    https://szpus.zhongmengdong.tech/
+八页导览册  https://szpus.zhongmengdong.tech/guide.pdf
+GitHub 工程  https://github.com/supermeipork/szpu-3d
+
+一　把一张明信片发给同学
+
+【东湖 · 给新同学】    Postcard-xili.jpg
+
+开学前，先一起逛逛西丽湖吧。从正门找厚德楼的钟塔，再往东湖边走。看到两只黑天鹅，就在那儿等我。
+
+https://szpus.zhongmengdong.tech/
+
+【东湖 · 给同班同学】    Postcard-xili.jpg
+
+今天下课走远一点吧。去东湖看看黑天鹅，再绕回宿舍。先在三维校园里挑个碰面的地方，记得把视角发给我。
+
+https://szpus.zhongmengdong.tech/
+
+【东湖 · 给老同学】    Postcard-xili.jpg
+
+好久没一起走过西丽湖了。还记得以前站在哪儿，能把东湖和柳园双塔一起拍进照片里吗？进来找找那个角度吧。
+
+https://szpus.zhongmengdong.tech/
+
+【柳园 · 给新同学】    Postcard-willow.jpg
+
+分到柳园了？我们可以先在手机里走一遍正业路。沿坡往上，看看左边树下的单车，再认认入口的保安亭。报到当天记得跟着现场指引走。
+
+https://szpus.zhongmengdong.tech/#route=willow
+
+【柳园 · 给同班同学】    Postcard-willow.jpg
+
+柳园坡上，左手边那一长排自行车里，你还记得自己的车停在哪儿吗？点一下停住，转头找一找。我在保安亭旁边等你。
+
+https://szpus.zhongmengdong.tech/#route=willow
+
+【柳园 · 给老同学】    Postcard-willow.jpg
+
+还记得推车上柳园那段坡吗？拐过树荫，经过保安亭，再抬头就能看见宿舍。今天换个走法，在手机里沿正业路回去一趟。
+
+https://szpus.zhongmengdong.tech/#route=willow
+
+【均园 · 给新同学】    Postcard-jun.jpg
+
+第一次去均园，先在三维校园里认认正行路。上坡时向右看看楼下的单车，经过转角的岗亭，前面就是 D、E 栋。报到路线以学校通知为准。
+
+https://szpus.zhongmengdong.tech/#route=jun
+
+【均园 · 给同班同学】    Postcard-jun.jpg
+
+从正行路上坡，路过右边楼下那排单车，在保安亭拐个弯。来猜猜我会在哪一栋等你？打开均园这段路，发个视角给我。
+
+https://szpus.zhongmengdong.tech/#route=jun
+
+【均园 · 给老同学】    Postcard-jun.jpg
+
+以前从均园楼下出发，总有人在转角喊一声“等我一下”。今天再沿正行路走一遍，到那间保安亭停一停。会想起谁呢？
+
+https://szpus.zhongmengdong.tech/#route=jun
+
+
+二　社团与校友活动
+
+【朋友圈】    Xili-Square.jpg
+
+下课了，柳园还是均园？
+
+从东湖边出发，一边是正业路，一边是正行路。哪条坡上有你以前停单车的地方？我在手机里走了一遍西丽湖，给你留了条路。
+
+https://szpus.zhongmengdong.tech/
+
+【小红书】    Postcard-xili.jpg
+
+开学前，先在手机里走一遍深职大
+
+第一次去西丽湖，可以先试试这三站。
+
+① 在三维全景里找白色拱门，点一下，看看厚德楼的钟塔在哪边。
+② 到东湖看黑天鹅，拖动画面，找找树梢上方的柳园双塔。
+③ 选柳园或均园，沿坡走回宿舍。看到保安亭时暂停，转头就能看见坡边的单车。
+
+点「分享」可以复制眼前的视角。把链接发给室友，看看能不能在校园里认出彼此的位置。
+
+独立制作的三维复原，报到路线请看学校通知和现场标识。
+#深圳职业技术大学 #深职大 #西丽湖 #大学生活 #新生报到
+
+【同学群 · 柳园】    Xili-Liuyuan.mp4
+
+猜一猜，这是回哪一栋楼的路？
+
+沿正业路上坡，经过树下的单车和保安亭，一起走回柳园。视频里认出那条坡了，就试试三维版。走到车列旁边点一下，还能转头。
+
+https://szpus.zhongmengdong.tech/#route=willow
+
+【同学群 · 均园】    Xili-Junyuan.mp4
+
+路过这间保安亭，你会往哪边拐？
+
+28 秒，沿正行路从坡下走到均园 D、E 栋。想在楼下多看一眼，打开链接就能停下来自己走。
+
+https://szpus.zhongmengdong.tech/#route=jun
+
+【公众号与社团推文】    Xili-Article.jpg
+
+回到西丽湖，从东湖边走回宿舍
+
+认出校园，有时只需要一个转角。
+
+在柳园，沿正业路上坡，左边树下停满单车。在均园，车列靠着正行路右边的宿舍楼。走到保安亭，许多人不看路牌都知道下一步该往哪儿走。
+
+《回到西丽湖》把这些转角做成了一座可以在手机里逛的三维校园。第一次来，可以从正门认认厚德楼。还在读书，可以和室友各挑一个地方，交换视角链接。离开学校几年了，也可以把夜色调出来，找找熟悉的那一排窗。
+
+打开 3D 校园 https://szpus.zhongmengdong.tech/
+东湖、柳园和均园明信片 https://github.com/supermeipork/szpu-3d/blob/main/docs/SHARE.md
+
+个人独立制作，部分位置、坡度和建筑细节含估算。到校与通行请以学校公告和现场标识为准。
+
+【技术社区】    Xili-Community.jpg
+
+从 Blender 的一帧，走进 Three.js 的西丽湖
+
+在柳园单车区停下来，选「自由走」，转身看向刚走过的坡道。这个深圳职业技术大学三维校园项目把离线相机交给了浏览器。
+
+两条步行路线合计 1,238 帧，Blender 与网页共用路径取样逻辑。可以先看实际效果，再对照 src/routes.js 和 src/ground.js 读代码。
+
+体验 https://szpus.zhongmengdong.tech/#around=willow1
+GitHub https://github.com/supermeipork/szpu-3d
+Blender 工程 https://github.com/supermeipork/szpu-3d/releases/latest
+
+
+三　署名与说明
+
+《回到西丽湖》· 深圳职业技术大学三维校园漫游，个人独立三维复原。
+地图数据 © OpenStreetMap contributors  https://www.openstreetmap.org/copyright
+摄影、地图、材质与字体来源  https://szpus.zhongmengdong.tech/data/sources.txt

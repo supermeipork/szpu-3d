@@ -1,6 +1,6 @@
 # 把西丽湖发给同学
 
-[进入三维校园](https://szpus.zhongmengdong.tech/) · [导览册 PDF](https://szpus.zhongmengdong.tech/guide.pdf) · [项目首页](../README.md)
+[进入三维校园](https://szpus.zhongmengdong.tech/) · [导览册 PDF](https://szpus.zhongmengdong.tech/guide.pdf) · [十五组配文](COPY.txt) · [完整宣传包](https://github.com/supermeipork/szpu-3d/releases/latest/download/SZPU-Press.zip) · [项目首页](../README.md)
 
 三张明信片拍自同一个 Blender 校园。东湖这张打开全景，另外两张带你走上各自的坡道。点图可以打开原尺寸，长按或下载保存。
 
@@ -31,6 +31,19 @@
 > 一条在 Blender 里渲染的上坡路线，怎么让人随时接手，转头走向另一栋楼？这个深圳职业技术大学校园项目用同一条曲线驱动离线相机和网页步行。先在柳园的单车区停住，选「自由走」，再去代码里对照坐标和朝向。
 >
 > [试走](https://szpus.zhongmengdong.tech/#around=willow1) · [GitHub 工程](https://github.com/supermeipork/szpu-3d) · [实现说明](../BUILD.md)
+
+## 做一张推文封面
+
+<a href="media/article.jpg"><img width="100%" alt="回到西丽湖，公众号横版头图" src="media/article.jpg"></a>
+
+| 场合 | 可直接保存的文件 |
+| --- | --- |
+| 迎新、社团海报、校友活动 | [A4 三页海报](https://github.com/supermeipork/szpu-3d/releases/latest/download/Xili-Posters-A4.pdf) · [导览册](https://github.com/supermeipork/szpu-3d/releases/latest/download/SZPU-guide.pdf) |
+| 朋友圈、小红书 | [带二维码的方图](media/square.jpg) · [东湖](../public/press/xili.jpg) · [柳园](../public/press/willow.jpg) · [均园](../public/press/jun.jpg) |
+| 微信推文与技术社区 | [1880 × 800 头图](media/article.jpg) · [4∶3 封面](media/community.jpg) · [GitHub 预览图](media/social-preview.jpg) |
+| 线下播放 | [柳园约 24 秒](https://github.com/supermeipork/szpu-3d/releases/latest/download/Xili-Liuyuan.mp4) · [均园 28 秒](https://github.com/supermeipork/szpu-3d/releases/latest/download/Xili-Junyuan.mp4) |
+
+[配文原文](COPY.txt)里有东湖、柳园和均园各三份邀请，分别写给新生、在校生和老同学。另有六份可直接复制的分享配文，包含目的地链接和配图文件名。[文件清单](PRESS.txt)
 
 ## 发送前
 

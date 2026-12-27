@@ -1,0 +1,38 @@
+回到西丽湖
+深圳职业技术大学三维校园漫游
+
+打开校园   https://szpus.zhongmengdong.tech/
+GitHub     https://github.com/supermeipork/szpu-3d
+
+发给同学
+
+  Postcard-xili.jpg        扫码进入西丽湖三维全景
+  Postcard-willow.jpg      扫码沿正业路走上柳园
+  Postcard-jun.jpg         扫码沿正行路走上均园
+  COPY.txt                 九份明信片配文和六组分享文案，写给新同学、室友、校友及技术社区
+
+看两段上坡的路
+
+  Xili-Liuyuan.mp4         柳园，23.58 秒，566 帧
+  Xili-Junyuan.mp4         均园，28 秒，672 帧
+
+两段均为 Blender 离线渲染的无声三维漫游，1440 × 1080，24 帧每秒。
+完整互动版可在浏览器中暂停、环顾和接着走。
+
+做社团推文、迎新和校友活动
+
+  Xili-Article.jpg         1880 × 800，推文头图
+  Xili-Square.jpg          1440 × 1440，二维码方图
+  Xili-Community.jpg       1440 × 1080，社区封面
+  GitHub-social-preview.jpg    1280 × 640，仓库链接预览
+  East-Lake.png            2880 × 2160，东湖三维渲染原图
+  Xili-Posters-A4.pdf      A4 三页，保留二维码白边，打印后可先试扫
+  SZPU-guide.pdf           八页导览册，含地标、机位和路线链接
+
+请保留独立三维复原说明及地图署名。使用无字的原图时可附上下面两行。
+
+《回到西丽湖》· 深圳职业技术大学三维校园漫游，个人独立三维复原
+https://szpus.zhongmengdong.tech/  ·  地图数据 © OpenStreetMap contributors  https://www.openstreetmap.org/copyright
+
+坡度、岗亭、车列和部分楼宇细节含估算。到校与通行请以校方通知和现场标识为准。
+第三方素材分别保留原有权利，完整署名详见 sources.txt。
